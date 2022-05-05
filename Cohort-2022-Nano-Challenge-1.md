@@ -20,4 +20,5 @@
 * 펠릭스 : [NC1](https://github.com/Pos-Felix/NC1_Felix/tree/main/NC1_Felix)
 * 테오 : [SwiftJourney](https://github.com/phainestha1/SwiftJourney)
 * 혹서 : [Ggamji](https://github.com/GREATHOAXER/Ggamji)
+* 커리 : [iOSPedia](https://github.com/JaewoongLee-swift/iOSPedia) 커리가 공부한 iOS 관련된 내용을 볼 수 있는 앱
 
