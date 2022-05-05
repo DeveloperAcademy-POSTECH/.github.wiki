@@ -10,6 +10,7 @@
 * 건 : [life-wrong-answer-note](https://github.com/namgeon1106/life-wrong-answer-note)
 * 네이스 : [SwiftDocument](https://github.com/JungYunseong/SwiftDocument) 디양한 문서들(HIG, SwiftUI 등)를 같이 검색할 수 있는 앱
 * 랑 : [flicker](https://github.com/bee712/flicker) 글쓰기에 시간 제한을 두어 글쓰기에 집중하도록 독려하는 앱
+* 레이먼드 : [Activity Recommender](https://github.com/garlicvread/nc1_activityRecommender)
 * 레티샤 : [HappyBank](https://github.com/KiYoonSu/HappyBank)
 * 민초 : [NewDictionary](https://github.com/uudquark/NewDictionary)
 * 오션 : [NC1](https://github.com/hurdasol98/NC1_Ocean.git)
@@ -23,4 +24,3 @@
 * 테오 : [SwiftJourney](https://github.com/phainestha1/SwiftJourney)
 * 혹서 : [Ggamji](https://github.com/GREATHOAXER/Ggamji)
 * 홍기 : [HongKi](https://github.com/otoolz/HongKiApp) NC1 기간에 공부한 내용 보여주는 앱
-
