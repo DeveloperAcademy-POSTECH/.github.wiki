@@ -13,6 +13,7 @@
 * 레이먼드 : [Activity Recommender](https://github.com/garlicvread/nc1_activityRecommender)
 * 레티샤 : [HappyBank](https://github.com/KiYoonSu/HappyBank)
 * 민초 : [NewDictionary](https://github.com/uudquark/NewDictionary)
+* 쏘이 : [Remember](https://github.com/JIWON1923/Remember)
 * 오션 : [NC1](https://github.com/hurdasol98/NC1_Ocean.git)
 * 우디 : [포항공대 학식 메뉴 알림 어플](https://github.com/insub4067/NanoChallenge1-Afternoon-Woody-POSMEAL)
 * 융식 : [Gitstudy](https://github.com/YunSeok-Choi/StudyGit)
