@@ -14,6 +14,7 @@
 * 오션 : [NC1](https://github.com/hurdasol98/NC1_Ocean.git)
 * 제시카 : [HIG Quiz App](https://github.com/hanyeonhee/HIGQuizApp)
 * 지오 : [FilmLog](https://github.com/Cap0011/FilmLog)
+* 칼리 : [Mamuji](https://github.com/Dorodong96/Mamuji)
 * 커리 : [iOSPedia](https://github.com/JaewoongLee-swift/iOSPedia)
 * 펠릭스 : [NC1](https://github.com/Pos-Felix/NC1_Felix/tree/main/NC1_Felix)
 * 테오 : [SwiftJourney](https://github.com/phainestha1/SwiftJourney)
