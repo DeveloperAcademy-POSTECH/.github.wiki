@@ -1,1 +1,0 @@
-.커리:[iOSPedia](https://github.com/JaewoongLee-swift/iOSPedia)
