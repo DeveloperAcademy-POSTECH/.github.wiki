@@ -24,6 +24,7 @@
 * 레이먼드 : [Activity Recommender](https://github.com/garlicvread/nc1_activityRecommender)
 * 레티샤 : [HappyBank](https://github.com/KiYoonSu/HappyBank)
 * 로빈 : [SharedSchedule](https://github.com/minjae9610/SharedSchedule)
+* 루이 : [투닥투닥](https://github.com/100seo/nano-louie)
 * 민초 : [NewDictionary](https://github.com/uudquark/NewDictionary)
 * 소피 : [NPCanDoIt](https://github.com/eeunho/nanochallenge1)
 * 쏘이 : [Remember](https://github.com/JIWON1923/Remember)
