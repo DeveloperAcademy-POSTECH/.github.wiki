@@ -1,10 +1,13 @@
 ## 오전반
 ### 가나다순
 
+
+* 리버 : [River](https://github.com/rriver2/-AcaR-Nano-Challenge-1-)
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
+* 브라운 : [TeamPlace](https://github.com/deslog/TeamPlace)
 * 케미 : [Chemi's Dev Note](https://github.com/MMMIIIN/SwiftUIGuideBook)
 * 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
-* 리버 : [River](https://github.com/rriver2/-AcaR-Nano-Challenge-1-)
+
 
 ## 오후반
 ### 가나다순
