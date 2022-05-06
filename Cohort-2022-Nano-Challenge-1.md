@@ -31,6 +31,7 @@
 * 민초 : [NewDictionary](https://github.com/uudquark/NewDictionary)
 * 소피 : [NPCanDoIt](https://github.com/eeunho/nanochallenge1)
 * 송쿨 : [GreenAroundUs](https://github.com/song-cool/GreenAroundUs.git)
+* 스티브 : [CHAT:MO](https://github.com/myungjinsim/ios-NC1-CHATMO)
 * 쏘이 : [Remember](https://github.com/JIWON1923/Remember)
 * 에반 : [Re cital](https://github.com/eraser3031/Recital)
 * 오션 : [NC1](https://github.com/hurdasol98/NC1_Ocean.git)
