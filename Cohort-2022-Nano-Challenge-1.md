@@ -19,6 +19,7 @@
 * 건 : [LifeWrongAnswerNote](https://github.com/namgeon1106/LifeWrongAnswerNote)
 * 네이스 : [SwiftDocument](https://github.com/JungYunseong/SwiftDocument)
 * 드록바 : [AcademyPokemon](https://github.com/iDrogba/NC1)
+* 디기 : [음주 기록 앱](https://github.com/pagh2322/RecordAlchol)
 * 디박 : [Wine+](https://github.com/Junghoon-P/NC1_Wine-)
 * 라우 : [Sta](https://github.com/lau0505/NC1_Sta)
 * 랑 : [flicker](https://github.com/bee712/flicker) 글쓰기에 시간 제한을 두어 글쓰기에 집중하도록 독려하는 앱
@@ -35,6 +36,7 @@
 * 오션 : [NC1](https://github.com/hurdasol98/NC1_Ocean.git)
 * 우디 : [포스밀 [포항공대 학식 메뉴 알림 앱]](https://github.com/insub4067/NanoChallenge1-Afternoon-Woody-POSMEAL)
 * 융식 : [Gitstudy](https://github.com/YunSeok-Choi/StudyGit)
+* 제다이 : [학교종이 땡땡땡](https://github.com/shwoghk14/BreakTime)
 * 제시카 : [HIG Quiz App](https://github.com/hanyeonhee/HIGQuizApp)
 * 지오 : [FilmLog](https://github.com/Cap0011/FilmLog)
 * 치콩 : [FavMovie](https://github.com/jeohong/FavMovie)
@@ -47,5 +49,4 @@
 * 해츨링 : [OneChallenge](https://github.com/woo0dev/NC1OneChallenge)
 * 혹서 : [Ggamji](https://github.com/GREATHOAXER/Ggamji)
 * 홍기 : [HongKi](https://github.com/otoolz/HongKiApp) NC1 기간에 공부한 내용 보여주는 앱
-* 디기 : [음주 기록 앱](https://github.com/pagh2322/RecordAlchol)
-* 제다이 : [학교종이 땡땡땡](https://github.com/shwoghk14/BreakTime)
+
