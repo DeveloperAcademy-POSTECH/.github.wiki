@@ -10,7 +10,7 @@
 * 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
 * 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
 * 에코 : [Notifiweather](https://github.com/imparang/Notiweather)
-* 우기 : [SteppingStene](https://github.com/JIW00NG/SteppingStone)
+* 우기 : [SteppingStone](https://github.com/JIW00NG/SteppingStone)
 
 ## 오후반
 ### 가나다순
