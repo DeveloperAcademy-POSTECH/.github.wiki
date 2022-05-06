@@ -3,6 +3,7 @@
 
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
 * 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
+* 리버 : [https://github.com/rriver2/-AcaR-Nano-Challenge-1-)
 
 ## 오후반
 ### 가나다순
