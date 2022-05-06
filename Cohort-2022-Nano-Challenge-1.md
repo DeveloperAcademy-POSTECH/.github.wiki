@@ -8,7 +8,7 @@
 * 브라운 : [TeamPlace](https://github.com/deslog/TeamPlace)
 * 케미 : [Chemi's Dev Note](https://github.com/MMMIIIN/SwiftUIGuideBook)
 * 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
-
+* 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
 
 ## 오후반
 ### 가나다순
