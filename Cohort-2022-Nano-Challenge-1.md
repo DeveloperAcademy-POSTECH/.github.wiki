@@ -1,7 +1,7 @@
 ## 오전반
 ### 가나다순
 
-
+* 레이 : [Memoji Collector](https://github.com/moonjs0113/MemojiCollector)
 * 리버 : [River](https://github.com/rriver2/-AcaR-Nano-Challenge-1-)
 * 리오 : [SwiftAuth](https://github.com/leobang17/AppleDeveloperAcademy-NC1)
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
