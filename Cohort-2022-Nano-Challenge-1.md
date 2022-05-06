@@ -23,7 +23,7 @@
 * 랑 : [flicker](https://github.com/bee712/flicker) 글쓰기에 시간 제한을 두어 글쓰기에 집중하도록 독려하는 앱
 * 레이먼드 : [Activity Recommender](https://github.com/garlicvread/nc1_activityRecommender)
 * 레티샤 : [HappyBank](https://github.com/KiYoonSu/HappyBank)
-* 로비 : [SharedSchedule](https://github.com/minjae9610/SharedSchedule)
+* 로빈 : [SharedSchedule](https://github.com/minjae9610/SharedSchedule)
 * 민초 : [NewDictionary](https://github.com/uudquark/NewDictionary)
 * 소피 : [NPCanDoIt](https://github.com/eeunho/nanochallenge1)
 * 쏘이 : [Remember](https://github.com/JIWON1923/Remember)
