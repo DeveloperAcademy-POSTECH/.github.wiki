@@ -2,6 +2,7 @@
 ### 가나다순
 
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
+* 케미 : [Chemi's Dev Note] (https://github.com/MMMIIIN/SwiftUIGuideBook)
 * 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
 * 리버 : [River](https://github.com/rriver2/-AcaR-Nano-Challenge-1-)
 
