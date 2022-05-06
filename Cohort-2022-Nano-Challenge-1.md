@@ -9,6 +9,7 @@
 * 케미 : [Chemi's Dev Note](https://github.com/MMMIIIN/SwiftUIGuideBook)
 * 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
 * 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
+* 에코 : [Notifiweather](https://github.com/imparang/Notiweather)
 
 ## 오후반
 ### 가나다순
