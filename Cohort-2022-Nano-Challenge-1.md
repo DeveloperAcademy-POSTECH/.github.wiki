@@ -6,6 +6,7 @@
 * 리오 : [SwiftAuth](https://github.com/leobang17/AppleDeveloperAcademy-NC1)
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
 * 브라운 : [TeamPlace](https://github.com/deslog/TeamPlace)
+* 잭 : [SwiftFalshCards](https://github.com/SeonJeon/SwiftFlashCards)
 * 케미 : [Chemi's Dev Note](https://github.com/MMMIIIN/SwiftUIGuideBook)
 * 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
 * 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
