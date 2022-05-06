@@ -28,6 +28,7 @@
 * 융식 : [Gitstudy](https://github.com/YunSeok-Choi/StudyGit)
 * 제시카 : [HIG Quiz App](https://github.com/hanyeonhee/HIGQuizApp)
 * 지오 : [FilmLog](https://github.com/Cap0011/FilmLog)
+* 치콩 : [FavMovie](https://github.com/jeohong/FavMovie)
 * 칼리 : [Mamuji](https://github.com/Dorodong96/Mamuji)
 * 커리 : [iOSPedia](https://github.com/JaewoongLee-swift/iOSPedia)
 * 펠릭스 : [NC1](https://github.com/Pos-Felix/NC1_Felix/tree/main/NC1_Felix)
