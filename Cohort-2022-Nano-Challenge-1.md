@@ -3,7 +3,7 @@
 
 
 * 리버 : [River](https://github.com/rriver2/-AcaR-Nano-Challenge-1-)
-* 리오 : [SwiftAuth] (https://github.com/leobang17/AppleDeveloperAcademy-NC1)
+* 리오 : [SwiftAuth](https://github.com/leobang17/AppleDeveloperAcademy-NC1)
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
 * 브라운 : [TeamPlace](https://github.com/deslog/TeamPlace)
 * 케미 : [Chemi's Dev Note](https://github.com/MMMIIIN/SwiftUIGuideBook)
