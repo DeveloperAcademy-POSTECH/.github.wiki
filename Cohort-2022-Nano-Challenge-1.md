@@ -33,4 +33,4 @@
 * 테오 : [SwiftJourney](https://github.com/phainestha1/SwiftJourney)
 * 혹서 : [Ggamji](https://github.com/GREATHOAXER/Ggamji)
 * 홍기 : [HongKi](https://github.com/otoolz/HongKiApp) NC1 기간에 공부한 내용 보여주는 앱
-* 디기 : [Digi](https://github.com/pagh2322/RecordAlchol)
+* 디기 : [음주 기록 앱](https://github.com/pagh2322/RecordAlchol)
