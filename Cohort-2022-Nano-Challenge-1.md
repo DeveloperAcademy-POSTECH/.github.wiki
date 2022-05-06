@@ -12,7 +12,7 @@
 ## 오후반
 ### 가나다순
 
-* 건 : [life-wrong-answer-note](https://github.com/namgeon1106/life-wrong-answer-note)
+* 건 : [LifeWrongAnswerNote](https://github.com/namgeon1106/LifeWrongAnswerNote)
 * 네이스 : [SwiftDocument](https://github.com/JungYunseong/SwiftDocument)
 * 랑 : [flicker](https://github.com/bee712/flicker) 글쓰기에 시간 제한을 두어 글쓰기에 집중하도록 독려하는 앱
 * 레이먼드 : [Activity Recommender](https://github.com/garlicvread/nc1_activityRecommender)
