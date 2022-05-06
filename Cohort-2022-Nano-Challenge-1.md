@@ -17,7 +17,7 @@
 
 * 건 : [LifeWrongAnswerNote](https://github.com/namgeon1106/LifeWrongAnswerNote)
 * 네이스 : [SwiftDocument](https://github.com/JungYunseong/SwiftDocument)
-* 드록바 : [HumanPokemon](https://github.com/iDrogba/NC1)
+* 드록바 : [AcademyPokemon](https://github.com/iDrogba/NC1)
 * 디박 : [Wine+](https://github.com/Junghoon-P/NC1_Wine-)
 * 라우 : [Sta](https://github.com/lau0505/NC1_Sta)
 * 랑 : [flicker](https://github.com/bee712/flicker) 글쓰기에 시간 제한을 두어 글쓰기에 집중하도록 독려하는 앱
