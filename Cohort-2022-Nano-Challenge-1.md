@@ -12,6 +12,7 @@
 * 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
 * 에코 : [Notifiweather](https://github.com/imparang/Notiweather)
 * 우기 : [SteppingStone](https://github.com/JIW00NG/SteppingStone)
+* 유스 : [나작사(나만의작은사전)](https://github.com/kimscastle/Nano_Challenge_1)
 * 포딩 : [A_Git](https://github.com/Yeongwoo-Poding/A_Git)
 
 ## 오후반
