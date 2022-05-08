@@ -33,6 +33,7 @@
 * 루크 : [Make You Dance](https://github.com/Apple-Kong/MYD)
 * 민초 : [NewDictionary](https://github.com/uudquark/NewDictionary)
 * 베테브 : [UIUX사고훈련](https://github.com/LEJMO/UIUX-thinking-training)
+* 벤 : [쫌 일라라](https://github.com/dkdo1406/stand-up)
 * 소피 : [NPCanDoIt](https://github.com/eeunho/nanochallenge1)
 * 송쿨 : [GreenAroundUs](https://github.com/song-cool/GreenAroundUs.git)
 * 스티브 : [CHAT:MO](https://github.com/myungjinsim/ios-NC1-CHATMO)
