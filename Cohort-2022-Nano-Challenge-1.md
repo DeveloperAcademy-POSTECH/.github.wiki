@@ -47,6 +47,7 @@
 * 치콩 : [FavMovie](https://github.com/jeohong/FavMovie)
 * 칼리 : [Mamuji](https://github.com/Dorodong96/Mamuji)
 * 커리 : [iOSPedia](https://github.com/JaewoongLee-swift/iOSPedia)
+* 코인 : [Hangeul](https://github.com/Juhwa-Lee1023/Hangeul)
 * 펠릭스 : [NC1](https://github.com/Pos-Felix/NC1_Felix/tree/main/NC1_Felix)
 * 테오 : [SwiftJourney](https://github.com/phainestha1/SwiftJourney)
 * 티모 : [TIF: Today I Felt](https://github.com/timo-nam/today-i-felt)
