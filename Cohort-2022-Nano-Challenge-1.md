@@ -19,7 +19,7 @@
 * 윌 : [ShowMyAcademyHistory](https://github.com/sunshiningsoo/ShowMyAcademyHistoryApp)
 * 유니스: [CouponCalendar](https://github.com/EuniceNam/CouponCalendar)
 * 유스 : [나작사(나만의작은사전)](https://github.com/kimscastle/Nano_Challenge_1)
-* 포딩 : [A_Git](https://github.com/Yeongwoo-Poding/A_Git)
+* 포딩 : [A_Git](https://github.com/Yeongwoo-Poding/A_Git) 아카데미 러너들의 공부 시간을 확인하는 앱
 * 이드 : [Musicary](https://github.com/seongmin221/ADA_NC1_Musicary)
 * 콜리 : [Musiccoli](https://github.com/SohyeonKim-dev/Musiccoli_App)
 
