@@ -46,6 +46,7 @@
 * 우디 : [포스밀 [포항공대 학식 메뉴 알림 앱]](https://github.com/insub4067/NanoChallenge1-Afternoon-Woody-POSMEAL)
 * 융식 : [Gitstudy](https://github.com/YunSeok-Choi/StudyGit)
 * 제다이 : [학교종이 땡땡땡](https://github.com/shwoghk14/BreakTime)
+* 제로 : [Zero Game](https://github.com/yys88699/ZeroGame)
 * 제시카 : [HIG Quiz App](https://github.com/hanyeonhee/HIGQuizApp)
 * 지오 : [FilmLog](https://github.com/Cap0011/FilmLog)
 * 치콩 : [FavMovie](https://github.com/jeohong/FavMovie)
