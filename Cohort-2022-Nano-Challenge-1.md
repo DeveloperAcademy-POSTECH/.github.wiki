@@ -57,6 +57,7 @@
 * 티모 : [TIF: Today I Felt](https://github.com/timo-nam/today-i-felt)
 * 할로겐 : [Swift Note](https://github.com/HanGyeongjun/SwiftNote)
 * 해츨링 : [OneChallenge](https://github.com/woo0dev/NC1OneChallenge)
+* 혀키 : [SwAg](https://github.com/DevLuce/SwAg)
 * 혹서 : [Ggamji](https://github.com/GREATHOAXER/Ggamji)
 * 홍기 : [HongKi](https://github.com/otoolz/HongKiApp) NC1 기간에 공부한 내용 보여주는 앱
 
