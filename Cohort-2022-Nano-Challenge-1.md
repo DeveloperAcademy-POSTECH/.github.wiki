@@ -15,6 +15,7 @@
 * 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
 * 에코 : [Notifiweather](https://github.com/imparang/Notiweather)
 * 우기 : [SteppingStone](https://github.com/JIW00NG/SteppingStone)
+* 우디 : [iOS Question App](https://github.com/wody-d/iOSQuestionApp)
 * 윌 : [ShowMyAcademyHistory](https://github.com/sunshiningsoo/ShowMyAcademyHistoryApp)
 * 유니스: [CouponCalendar](https://github.com/EuniceNam/CouponCalendar)
 * 유스 : [나작사(나만의작은사전)](https://github.com/kimscastle/Nano_Challenge_1)
