@@ -1,6 +1,7 @@
 ## 오전반
 ### 가나다순
 
+* 고반 : [colorYou](https://github.com/Gobans/NC1_SCT)
 * 레이 : [Memoji Collector](https://github.com/moonjs0113/MemojiCollector)
 * 리버 : [AcaR](https://github.com/rriver2/-AcaR-Nano-Challenge-1-) Reflection App for Apple Developer Academy Student
 * 리오 : [SwiftAuth](https://github.com/leobang17/AppleDeveloperAcademy-NC1)
