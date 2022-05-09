@@ -35,6 +35,7 @@
 * 루이 : [투닥투닥](https://github.com/100seo/nano-louie)
 * 루크 : [Make You Dance](https://github.com/Apple-Kong/MYD)
 * 민초 : [NewDictionary](https://github.com/uudquark/NewDictionary)
+* 버킬 : [DailyBuckil](https://github.com/Byeongsoo-Min/DailyBuckil)
 * 베테브 : [UIUX사고훈련](https://github.com/LEJMO/UIUX-thinking-training)
 * 벤 : [쫌 일라라](https://github.com/dkdo1406/stand-up)
 * 벳져 : [CalendarApp](https://github.com/Byeonjinha/calendarApp)
