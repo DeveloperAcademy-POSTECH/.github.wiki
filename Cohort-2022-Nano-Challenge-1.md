@@ -37,6 +37,7 @@
 * 디박 : [Wine+](https://github.com/Junghoon-P/NC1_Wine-)
 * 라우 : [Sta](https://github.com/lau0505/NC1_Sta)
 * 랑 : [flicker](https://github.com/bee712/flicker) 글쓰기에 시간 제한을 두어 글쓰기에 집중하도록 독려하는 앱
+* 레드 : [SuperJ](https://github.com/sm-amoled/NC1_SuperJ)
 * 레이먼드 : [Activity Recommender](https://github.com/garlicvread/nc1_activityRecommender)
 * 레티샤 : [HappyBank](https://github.com/KiYoonSu/HappyBank)
 * 로빈 : [SharedSchedule](https://github.com/minjae9610/SharedSchedule)
