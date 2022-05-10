@@ -64,7 +64,7 @@
 * 지오 : [FilmLog](https://github.com/Cap0011/FilmLog)
 * 초이 : [Choice](https://github.com/Hyeminchio/Choice)
 * 치콩 : [FavMovie](https://github.com/jeohong/FavMovie)
-* 창브로 : [모여모여 풋살] (https://github.com/LeeChangHyeong/Soccer_Match_NC1)
+* 창브로 : [모여모여 풋살](https://github.com/LeeChangHyeong/Soccer_Match_NC1)
 * 칼리 : [Mamuji](https://github.com/Dorodong96/Mamuji)
 * 커리 : [iOSPedia](https://github.com/JaewoongLee-swift/iOSPedia)
 * 코인 : [Hangeul](https://github.com/Juhwa-Lee1023/Hangeul)
