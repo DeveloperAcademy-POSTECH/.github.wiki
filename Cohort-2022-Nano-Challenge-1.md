@@ -22,6 +22,8 @@
 * 포딩 : [A_Git](https://github.com/Yeongwoo-Poding/A_Git) 아카데미 러너들의 공부 시간을 확인하는 앱
 * 이드 : [Musicary](https://github.com/seongmin221/ADA_NC1_Musicary)
 * 콜리 : [Musiccoli](https://github.com/SohyeonKim-dev/Musiccoli_App)
+* 에디 : [ABO](https://github.com/JUNY0110/EmergencyApp_Widget) 응급의료앱
+
 
 ## 오후반
 ### 가나다순
