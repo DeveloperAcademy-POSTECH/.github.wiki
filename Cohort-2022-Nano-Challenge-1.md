@@ -75,6 +75,7 @@
 * 코인 : [Hangeul](https://github.com/Juhwa-Lee1023/Hangeul)
 * 펠릭스 : [NC1](https://github.com/Pos-Felix/NC1_Felix/tree/main/NC1_Felix)
 * 테오 : [SwiftJourney](https://github.com/phainestha1/SwiftJourney)
+* 티나 : [SoccerAbroad](https://github.com/DeveloperAcademy-POSTECH/NC1)
 * 티모 : [TIF: Today I Felt](https://github.com/timo-nam/today-i-felt)
 * 할로겐 : [Swift Note](https://github.com/HanGyeongjun/SwiftNote)
 * 해츨링 : [OneChallenge](https://github.com/woo0dev/NC1OneChallenge)
