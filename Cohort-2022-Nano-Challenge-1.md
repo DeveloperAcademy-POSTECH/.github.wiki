@@ -23,6 +23,8 @@
 * 이드 : [Musicary](https://github.com/seongmin221/ADA_NC1_Musicary)
 * 콜리 : [Musiccoli](https://github.com/SohyeonKim-dev/Musiccoli_App)
 * 에디 : [ABO](https://github.com/JUNY0110/EmergencyApp_Widget) 응급의료앱
+* 에이든 : [AdPod](https://github.com/DoAY9/Academy/tree/main/AdPod) 
+
 
 
 ## 오후반
