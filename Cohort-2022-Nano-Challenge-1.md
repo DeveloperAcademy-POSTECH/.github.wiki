@@ -10,22 +10,22 @@
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
 * 브라운 : [TeamPlace](https://github.com/deslog/TeamPlace)
 * 사이먼 : [KeyToSimon](https://github.com/dgfghsjd/KeyToSimon)
-* 잭 : [SwiftFalshCards](https://github.com/SeonJeon/SwiftFlashCards)
-* 케미 : [Chemi's Dev Note](https://github.com/MMMIIIN/SwiftUIGuideBook)
-* 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
-* 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
+* 에디 : [ABO](https://github.com/JUNY0110/EmergencyApp_Widget) 응급의료앱
+* 에이든 : [AdPod](https://github.com/DoAY9/Academy/tree/main/AdPod) 
+* 에이브리 : [Advent](https://github.com/chaneeii/AdventCalendar) 
 * 에코 : [Notifiweather](https://github.com/imparang/Notiweather)
 * 우기 : [SteppingStone](https://github.com/JIW00NG/SteppingStone)
 * 우디 : [iOS Question App](https://github.com/wody-d/iOSQuestionApp)
 * 윌 : [ShowMyAcademyHistory](https://github.com/sunshiningsoo/ShowMyAcademyHistoryApp)
 * 유니스: [CouponCalendar](https://github.com/EuniceNam/CouponCalendar)
 * 유스 : [나작사(나만의작은사전)](https://github.com/kimscastle/Nano_Challenge_1)
-* 포딩 : [A_Git](https://github.com/Yeongwoo-Poding/A_Git) 아카데미 러너들의 공부 시간을 확인하는 앱
 * 이드 : [Musicary](https://github.com/seongmin221/ADA_NC1_Musicary)
+* 잭 : [SwiftFalshCards](https://github.com/SeonJeon/SwiftFlashCards)
 * 콜리 : [Musiccoli](https://github.com/SohyeonKim-dev/Musiccoli_App)
-* 에디 : [ABO](https://github.com/JUNY0110/EmergencyApp_Widget) 응급의료앱
-* 에이든 : [AdPod](https://github.com/DoAY9/Academy/tree/main/AdPod) 
-* 에이브리 : [Advent](https://github.com/chaneeii/AdventCalendar) 
+* 케미 : [Chemi's Dev Note](https://github.com/MMMIIIN/SwiftUIGuideBook)
+* 켈리 : [Kelly's](https://github.com/Kelly-Chui/NC1-Kellys)
+* 포딩 : [A_Git](https://github.com/Yeongwoo-Poding/A_Git) 아카데미 러너들의 공부 시간을 확인하는 앱
+* 호종이 : [Gesture Study](https://github.com/HoJongPARK/Gesture-Study)
 
 
 
