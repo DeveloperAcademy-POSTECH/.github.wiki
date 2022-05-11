@@ -25,6 +25,7 @@
 * 콜리 : [Musiccoli](https://github.com/SohyeonKim-dev/Musiccoli_App)
 * 에디 : [ABO](https://github.com/JUNY0110/EmergencyApp_Widget) 응급의료앱
 * 에이든 : [AdPod](https://github.com/DoAY9/Academy/tree/main/AdPod) 
+* 에이브리 : [Advent](https://github.com/chaneeii/AdventCalendar) 
 
 
 
