@@ -58,6 +58,7 @@
 * 소피 : [NPCanDoIt](https://github.com/eeunho/nanochallenge1)
 * 송쿨 : [GreenAroundUs](https://github.com/song-cool/GreenAroundUs.git)
 * 스티브 : [CHAT:MO](https://github.com/myungjinsim/ios-NC1-CHATMO)
+* 스템 : [Recipe](https://github.com/stemmmm/recipe-nc1)
 * 쏘이 : [Remember](https://github.com/JIWON1923/Remember)
 * 안토니 : [스위프트 튜토리얼앱](https://github.com/jsh9611/SwiftTutorialApp)
 * 에반 : [Re cital](https://github.com/eraser3031/Recital)
@@ -86,6 +87,6 @@
 * 혹서 : [Ggamji](https://github.com/GREATHOAXER/Ggamji)
 * 홍기 : [HongKi](https://github.com/otoolz/HongKiApp) NC1 기간에 공부한 내용 보여주는 앱
 * 데이비드 : [David](https://github.com/David-ShinDJ/NC-David) 위치기반 일기작성앱
-* 스템 : [Recipe](https://github.com/stemmmm/recipe-nc1)
+
 
 
