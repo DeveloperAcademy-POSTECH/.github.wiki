@@ -10,6 +10,7 @@
 * 미뉴 : [Hi-G](https://github.com/taek0622/Hi-G)
 * 브라운 : [TeamPlace](https://github.com/deslog/TeamPlace)
 * 사이먼 : [KeyToSimon](https://github.com/dgfghsjd/KeyToSimon)
+* 알로라 : [What's Better](https://github.com/compuTasha/WhatsBetter)
 * 아보 : [AIG](https://github.com/Chaeho-Min/AIG.git) Avocado Interface Guidelines.
 * 에디 : [ABO](https://github.com/JUNY0110/EmergencyApp_Widget) 응급의료앱
 * 에이든 : [AdPod](https://github.com/DoAY9/Academy/tree/main/AdPod) 
