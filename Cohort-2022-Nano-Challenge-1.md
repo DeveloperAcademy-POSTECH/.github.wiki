@@ -65,7 +65,7 @@
 * 쏘이 : [Remember](https://github.com/JIWON1923/Remember)
 * 안토니 : [스위프트 튜토리얼앱](https://github.com/jsh9611/SwiftTutorialApp)
 * 에반 : [Re cital](https://github.com/eraser3031/Recital)
-* 엘리 : [One by One](https://github.com/JMM00/ios-NC1-OneByOne.git)
+* 엘리 : [One by One](https://github.com/JMM00/ios-NC1-OneByOne.git) 영화대사로 영어공부하기
 * 오션 : [NC1](https://github.com/hurdasol98/NC1_Ocean.git)
 * 우디 : [포스밀](https://github.com/insub4067/NanoChallenge1-Afternoon-Woody-POSMEAL) [포항공대 학식 메뉴 알림 앱]
 * 융식 : [Gitstudy](https://github.com/YunSeok-Choi/StudyGit)
