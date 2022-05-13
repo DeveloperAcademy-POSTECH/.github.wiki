@@ -15,6 +15,7 @@
 * 에이든 : [AdPod](https://github.com/DoAY9/Academy/tree/main/AdPod) 
 * 에이브리 : [Advent](https://github.com/chaneeii/AdventCalendar) 
 * 에코 : [Notifiweather](https://github.com/imparang/Notiweather)
+* 오즈 : [Info-Rugby](https://github.com/glitterer/Info-Rugby)
 * 우기 : [SteppingStone](https://github.com/JIW00NG/SteppingStone)
 * 우디 : [iOS Question App](https://github.com/wody-d/iOSQuestionApp)
 * 윌 : [ShowMyAcademyHistory](https://github.com/sunshiningsoo/ShowMyAcademyHistoryApp)
