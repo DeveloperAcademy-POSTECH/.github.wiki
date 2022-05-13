@@ -3,6 +3,7 @@
 
 * 고반 : [colorYou](https://github.com/Gobans/NC1_SCT) Sound Psychological Test App
 * 도피 : [FormatDescription](https://github.com/ddophi98/NC1_FormatDescription)
+* 듀나 : [Just A Guide](https://github.com/YoonAh-dev/Just-A-Guide)
 * 레이 : [Memoji Collector](https://github.com/moonjs0113/MemojiCollector)
 * 리버 : [AcaR](https://github.com/rriver2/-AcaR-Nano-Challenge-1-) Reflection App for Apple Developer Academy Student
 * 리오 : [SwiftAuth](https://github.com/leobang17/AppleDeveloperAcademy-NC1)
