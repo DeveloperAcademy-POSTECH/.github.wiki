@@ -2,6 +2,7 @@
 ### 가나다순
 
 * 고반 : [colorYou](https://github.com/Gobans/NC1_SCT) Sound Psychological Test App
+* 닉 : [Chillin](https://github.com/sy5072/Chillin)
 * 도피 : [FormatDescription](https://github.com/ddophi98/NC1_FormatDescription)
 * 듀나 : [Just A Guide](https://github.com/YoonAh-dev/Just-A-Guide)
 * 레이 : [Memoji Collector](https://github.com/moonjs0113/MemojiCollector)
