@@ -30,7 +30,8 @@
 
 [[MACRO Challenge]]   
 [[Nano Challenge 2]]   
-
+[[MiniChallenge 3]]   
+[[MiniChallenge 2]]   
 [[Nano Challenge 1]]   
 [[MiniChallenge 1]]
 
