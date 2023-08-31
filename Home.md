@@ -5,12 +5,12 @@
 
 #### 1. Challenge
 
-*[MACRO Challenge]()*  
-*Nano Challenge 2*  
-*[[MiniChallenge 3]]
-*Nano Challenge 1*  
-*[MiniChallenge 2](https://github.com/DeveloperAcademy-POSTECH/.github/blob/main/2023Cohort/MiniChallenge2.md)*  
-*MiniChallenge 1* 
+[[MACRO Challenge]]  
+[[Nano Challenge 2]]  
+[[MiniChallenge 3]]  
+[[Nano Challenge 1]]  
+[[MiniChallenge 2]]  
+[[MiniChallenge 1]]  
 
 <br>
 
@@ -28,20 +28,20 @@
 
 #### 1. Challenge
 
-*[MACRO Challenge](https://github.com/orgs/DeveloperAcademy-POSTECH/teams/macrochallenge_2022)*   
-*[Nano Challenge 2](https://github.com/DeveloperAcademy-POSTECH/.github/blob/main/2022Cohort/Nano2.md)*   
-*[MiniChallenge 3](https://github.com/orgs/DeveloperAcademy-POSTECH/teams/minichallenge3_2022)*   
-*[MiniChallenge 2](https://github.com/orgs/DeveloperAcademy-POSTECH/teams/minichallenge2_2022)*   
-*[Nano Challenge 1](https://github.com/DeveloperAcademy-POSTECH/.github/blob/main/2022Cohort/Nano1.md)*   
-*[MiniChallenge 1](https://github.com/orgs/DeveloperAcademy-POSTECH/teams/minichallenge1_2022)*
+[[MACRO Challenge]]  
+[[Nano Challenge 2]]  
+[[MiniChallenge 3]]  
+[[MiniChallenge 2]]  
+[[Nano Challenge 1]]  
+[[MiniChallenge 1]]  
 
 <br>
 
-#### [2. WWDC Student Challenge Winners' project](https://github.com/DeveloperAcademy-POSTECH/.github/blob/main/2022Cohort/WWDCStudentWinners.md)
+[[2. WWDC Student Challenge Winners' project]]
 
 <br>
 
-#### [3. Apps on the App Store](https://github.com/DeveloperAcademy-POSTECH/.github/blob/main/2022Cohort/AppsOnStore.md)
+[[3. Apps on the App Store]]
 
 <br>
 <br>
