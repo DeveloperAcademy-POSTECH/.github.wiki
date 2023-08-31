@@ -5,12 +5,12 @@
 
 #### 1. Challenge
 
-[[MACRO Challenge]]  
-[[Nano Challenge 2]]  
+MACRO Challenge  
+Nano Challenge 2  
 [[MiniChallenge 3]]  
-[[Nano Challenge 1]]  
+Nano Challenge 1  
 [[MiniChallenge 2]]  
-[[MiniChallenge 1]]  
+MiniChallenge 1  
 
 <br>
 
