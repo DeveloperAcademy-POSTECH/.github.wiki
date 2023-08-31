@@ -6,8 +6,6 @@
 * [MiniChallenge 2]()
 * [MiniChallenge 1]()
 
-<br>
-
 ### Cohort 2022
 * [MACRO Challenge]()
 * [Nano Challenge 2]()
