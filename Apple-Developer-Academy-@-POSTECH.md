@@ -1,4 +1,4 @@
-Developer Academy @ POSTECH
+Apple Developer Academy @ POSTECH
 
 ### Cohort 2023
 * [MACRO Challenge]()
