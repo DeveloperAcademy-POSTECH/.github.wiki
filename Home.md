@@ -7,7 +7,7 @@
 
 *[MACRO Challenge]()*  
 *Nano Challenge 2*  
-*[MiniChallenge 3](https://github.com/DeveloperAcademy-POSTECH/.github/blob/main/2023Cohort/MiniChallenge3.md)*  
+*[[MiniChallenge 3]]
 *Nano Challenge 1*  
 *[MiniChallenge 2](https://github.com/DeveloperAcademy-POSTECH/.github/blob/main/2023Cohort/MiniChallenge2.md)*  
 *MiniChallenge 1* 
