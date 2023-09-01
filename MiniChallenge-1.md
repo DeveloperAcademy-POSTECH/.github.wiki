@@ -193,6 +193,6 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/NatureUp)
 - Member : 마이즈, 니아, 네이스, 혀키, 에버랫
 
-#### Team 18 / [FiveOwls](https://github.com/DeveloperAcademy-POSTECH/WiKi-Map)
-- 🔗 Repository
+#### Team 18 / FiveOwls
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/WiKi-Map)
 - Member : 공돌, 펠릭스, 레티샤, 혹서, Robin
