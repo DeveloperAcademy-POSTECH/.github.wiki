@@ -138,7 +138,7 @@
 > Mentor : [Daisy](https://github.com/sujinlee0616), [Vivi](https://github.com/YebinKim)
 
 #### Team 7 / 겉바속촉
-- 🔗 Repository
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/PungDeong_Real)
 - Member : Hatchling, Luke, Lau, Sophie, Vihaan, drogba
 
 #### Team 8 / FinishLine
