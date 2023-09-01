@@ -153,8 +153,8 @@
 ### Group 4
 > Mentor : [Gommin](https://github.com/Joon-min), [Jason](https://github.com/jsonpassion)
 
-#### Team 10 
-- 🔗 Repository
+#### Team 10 / EZPZ
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/EZPZ)
 - Member : 세그, 류하, 린다, Coin, 예니, 최홍준
 
 #### Team 11 / MVP
