@@ -13,7 +13,7 @@
 - Member : 찰리, 켈리, 규, 머피, 윌로우, 레인
 
 #### Team 3 / 오감
-- 🔗 Repository
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/NEO-NA-DEU-LI)
 - Member : 닐, 메이, 파스타, 레나, 케일리
 
 
