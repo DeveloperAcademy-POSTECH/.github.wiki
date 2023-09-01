@@ -4,8 +4,8 @@
 ### Group 1 
 > Mentor : [Young](https://github.com/unnnyong), [Gommin](https://github.com/Joon-min), [Jiku](https://github.com/seuljiku), GodsWill
 
-#### Team 1 
-- 🔗 Repository
+#### Team 1 / chagokchagok
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/chagokchagok)
 - Member : 브라운 / Brown, 키 / Key, 잭 / Jack, 히로 / Hiro, 너울 / Neoul, 이솝 / Aesop
 
 #### Team 2 / GreedySquirrel
