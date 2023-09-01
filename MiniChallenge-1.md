@@ -5,7 +5,7 @@
 > Mentor : [Jiku](https://github.com/seuljiku), [Issac](https://github.com/DevKang)
 
 #### Team 1 / Poäng
-- 🔗 Repository
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/Poaeng)
 - Member : 너울, 윌, 워니, 켄, 리비, 히로
 
 #### Team 2 / 나이야가라
@@ -73,8 +73,8 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/alt-pic-nonblind)
 - Member : 모니카, 하디, 다니, 데이크, 임효석
 
-#### Team 14 
-- 🔗 Repository
+#### Team 14 / Haro
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/Haro)
 - Member : 제로, 가니, 레이, 민, 스마일
 
 #### Team 15 / Harukado
