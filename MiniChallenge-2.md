@@ -28,16 +28,16 @@
 - 🔗 Repository
 - Member : 코비 / Coby, 호야 / Hoya, 리비 / Livvy, 듀나 / Duna, 케미 / Chemi, 디너 / Dinner
 
-#### Team 6 
-- 🔗 Repository
+#### Team 6 / ECUBE
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team6-ECUBE)
 - Member : 밀리 / milli, 민 / Min, 다온 / Daon, 티모 / Teemo, 루키 / Rookie, 이드 / Id
 
 #### Team 7 
 - 🔗 Repository
 - Member : 이브 / Eve, 밀러 / Miller, 비트 / Bit, 닐 / Neal, 랜스 / Lance, 맥스 / Max
 
-#### Team 8 
-- 🔗 Repository
+#### Team 8 / WorkItTalkIt
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team8-WorkItTalkIt)
 - Member : 노엘 / Noel, 알로라 / Alola, 레나 / Lena, 머피 / Murphy, 한스 / HANS, 스누피 / Snoopy
 
 
@@ -65,20 +65,20 @@
 ### Group 4
 > Mentor : [Issac](https://github.com/DevKang), [Jason](https://github.com/jsonpassion), [Daisy](https://github.com/sujinlee0616)
 
-#### Team 13
-- 🔗 Repository
+#### Team 13 / RnB
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team13-RnB)
 - Member : 하루 / Haru, 레이 / Rey, 시로 / SIRO, 그라운드 / Ground, 모니카 / Monica, 사이먼 / Simon
 
-#### Team 14 
-- 🔗 Repository
+#### Team 14 / OXY
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team14-OXY)
 - Member : 데이크 / Dake, 쑤 / Ssoo, 에코 / Ekko, 케일리 / Keily, 니로 / Niro, 다니 / Dani
 
 #### Team 15 
 - 🔗 Repository
 - Member : 유니스 / eunice, 닉 / Nick (taekimd22), 소니 / Sohni, 스킵 / Skipp, 우기 / Woogy, 코지 / Cozy
 
-#### Team 16 
-- 🔗 Repository
+#### Team 16 / Trit
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team16-Trit)
 - Member : 유스 / Youth, 규 / Kyu, 루미 / lumi, 에이버리/Avery, 찰리 / Charlie, 애셔 / Asher
 
 
@@ -87,16 +87,16 @@
 ### Group 1 
 > Mentor : [Young](https://github.com/unnnyong), [Gommin](https://github.com/Joon-min), [Jiku](https://github.com/seuljiku), GodsWill
 
-#### Team 1 
-- 🔗 Repository
+#### Team 1 / HwasungCompany
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team1-HwasungCompany)
 - Member : 우디 / Woody, 베테브 / bethev, 엘리제 / EllyJ, 소피 / Sophie, 디기 / Digi, 에버렛 / Everett, 랑 / Rang
 
-#### Team 2 
-- 🔗 Repository
+#### Team 2 / HomeToGather
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team2-HomeToGather)
 - Member : 레드 / LED, 디박 / D-park, 앨리스 / Alice, 디노 / Dino, 해츨링 / Hatchling, 제이든 / Jayden, 져니 / Journey
 
-#### Team 3 
-- 🔗 Repository
+#### Team 3 / PocketCaddy
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2PocketCaddy)
 - Member : 니아 / Nia, 뱃져 / badger, 제리 / Jerry, 테오 / Theo, 드록바 / drogba, 티나 / Thina
 
 #### Team 4
@@ -115,12 +115,12 @@
 - 🔗 Repository
 - Member : 커리 / Curry, 미쯔 / Mizz, 산 / San, 데이비드 / David, 토비 / Toby, 사샤 / Sasha
 
-#### Team 7 
-- 🔗 Repository
+#### Team 7 / noo6
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/noo6)
 - Member : 융식 / YungSix, 쏘이 / soi, 루이 / Louie, 로미 / Romi, 안나 / Anna, 앤더스 / Anders
 
-#### Team 8 
-- 🔗 Repository
+#### Team 8 / TROL
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/TROL)
 - Member : 데일 / Dale, 준 / Joon, 버킬 / Buckil, 밀키 / Milky, 오션 / Ocean, 린다 / Rinda
 
 
@@ -128,20 +128,20 @@
 
 > Mentor : [Leeo](https://github.com/M1zz), [Vivi](https://github.com/YebinKim), Dora
 
-#### Team 9 
-- 🔗 Repository
+#### Team 9 / DayOne
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team9-DayOne)
 - Member : 제다이 / Jedi, 지오 / Jio, 송쿨 / SongCool, 비한 / vihaan, 벤 / Ben, 레티샤 / Leticia
 
-#### Team 10
-- 🔗 Repository
+#### Team 10 / Moment
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team10-Moment)
 - Member : 제시카 / jessica, 엑스 / X, 로빈 / Robin, 화나 / Hwana, 탐나 / Tamna, 스티브 / Steve
 
 #### Team 11 
 - 🔗 Repository
 - Member : 홍자 / Hongja, 코인 / Coin, 제로 / Zero, 준 / Jun, 빈 / Bean, 테디 / Teddy
 
-#### Team 12 
-- 🔗 Repository
+#### Team 12 / SIXGUYS
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team12-SIXGUYS)
 - Member : 개리 / Gary, 홍기 / Hongki, 케이 / K, 공돌 / Gongdol, 테리 / Terry, 꼬마 / Kkoma
 
 
