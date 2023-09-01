@@ -145,8 +145,8 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/FinishLine-Buy-or-not)
 - Member : 할로겐, 쏘이, 베테브, 송쿨, 테오, 데이비드
 
-#### Team 9 / 교
-- 🔗 Repository
+#### Team 9 / Mega-Pig
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/Mega-Pig)
 - Member : EllyJ, Dodo, Jessica, San, Toby
 
 
