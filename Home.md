@@ -10,7 +10,7 @@
 [[2023 MiniChallenge 3]]  
 2023 Nano Challenge 1  
 [[2023 MiniChallenge 2]]  
-2023 MiniChallenge 1  
+[[2023 MiniChallenge 1]]  
 
 <br>
 
