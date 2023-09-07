@@ -14,7 +14,7 @@
 
 <br>
 
-[[2. WWDC Student Challenge Winners' project]]
+[[2. 2023 WWDC Student Challenge Winners' project]]
 
 <br>
 
@@ -37,7 +37,7 @@
 
 <br>
 
-[[2. WWDC Student Challenge Winners' project]]
+[[2. 2022 WWDC Student Challenge Winners' project]]
 
 <br>
 
