@@ -14,7 +14,7 @@
 
 <br>
 
-#### 2. WWDC Student Challenge Winners' project
+[[2. WWDC Student Challenge Winners' project]]
 
 <br>
 
