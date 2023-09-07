@@ -1,197 +1,196 @@
+#### [🌞 Morning Session](#🌞-Morning-Session)
+#### [🌝 Afternoon Session](#Afternoon-Session)
+
+---
 
 ## 🌞 Morning Session
 
-### Group 1 
-> Mentor : [Jason](https://github.com/jsonpassion), Dora
+### Group 1
+> Mentor : Dora, [Jason](https://github.com/jsonpassion)
 
-#### Team 1 / 류진스
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team1-RyuJeans)
-- Member : 불망, 라딘, 사무엘, 웨슬리, 류
+#### Team 1 / RyuJeans
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team1-RyuJeans)
+- Member : Bulmang, Samuel, Wesley, Radin, Ryu
 
-#### Team 2 / 훠원님 오늘은 나오실거죠?
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team2-BurningBuddy)
-- Member : 배찌, 루나, 예나, 무호, 제이, 웨스트
+#### Team 2 / Burning Buddy
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team2-BurningBuddy)
+- Member : Yena, Bazzi, Jay, West, Muho, Luna
 
-#### Team 3 / LE SSERAFIM
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team3-LESSERAFIM)
-- Member : 니꼬, 오션(여), 구찌, 준, 앤디, 베리
-
+#### Team 3 / LESSERAFIM
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team3-LESSERAFIM)
+- Member : Jun, Niko, Berry, Ocean, gucci, Andy
 
 ### Group 2
 > Mentor : Sup, [Lingo](https://github.com/lingostar), [Gommin](https://github.com/Joon-min)
 
-#### Team 4 / 좋아요
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team4-KKAMPPAK)
-- Member : 우주, 다나, 워커, 래쉬, 하니, 화은
+#### Team 4
+- 🔗 Repository
+- Member : Whaeun, Hani, Woozu, Rash, Walker, Dana
 
-#### Team 5 / ５いしくなれ
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team5-DragonKitchen)
-- Member : 고긴스 ,디온, 이든, 우니, 해나, 기영
+#### Team 5
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team5-DragonKitchen)
+- Member : Uni, David Goggins, Eden, Dion, Kiyoung, Hannah
 
-#### Team 6 / 빡
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team6-Ppack)
-- Member : 산, 카일, 신디, 그레이스,  키위
-
+#### Team 6 / Ppack
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team6-Ppack)
+- Member : Kayle, Kiwi, Grace, Cindy, San
 
 ### Group 3
 
-> Mentor : [Issac](https://github.com/DevKang), [Daisy](https://github.com/sujinlee0616), Rinda
+> Mentor : [Isaac](https://github.com/DevKang), [Daisy](https://github.com/sujinlee0616), Rinda
 
-#### Team 7 / 퐈이링해야지~
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team7-Fighring)
-- Member : 젤리빈, 규니, 용팔이, 탐라, 리아, 라빈
+#### Team 7 / Fighring
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team7-Fighring)
+- Member : JellyBeen, Lia, Gyunni, Yong82, Lavine, Tamra
 
-#### Team 8 / 타일러 키우기
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2_Team8_ChagokChagok)
-- Member : 하니(Hani), 벤틀리, 클라우디아, 앤, 승(Seng), 타일러, 제트
+#### Team 8 / 타일러키우기
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2_Team8_ChagokChagok)
+- Member : Bentley, Claudia, zett, Anne, Tyler, Seng
 
 #### Team 9 / 하이오션
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2_HighOcean)
-- Member : 애월(Aewol). 오션(Ocean). 파도(Pado). 솔(Sol). 젠(Jen). 파인(Pine)
-
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2_HighOcean)
+- Member : Sol, Ocean, Aewol, Pine, Pado, Jen
 
 ### Group 4
 > Mentor : [Judy](https://github.com/manju-minji), [Jiku](https://github.com/seuljiku)
 
-#### Team 10 / 혹부리영감
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-TEAM10_BURIBURI)
-- Member : 가온, 로이스, 수, 페페, 유빈, 올리버
+#### Team 10 / 혹부리부리영감
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team10-BuriBuri)
+- Member : GAON, Oliver, pepe, Yubin, Royce, Su
 
-#### Team 11 / 최강 영감
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team11-EZ)
-- Member : 시즈, 말티, 플린, 지니, 퍼피
+#### Team 11 / EZ
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team11-EZ)
+- Member : Seez, Malty, Genie, Flynn, Puppy
 
-#### Team 12 / 외주 업체
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-morning-Team12-DreamLog)
-- Member : 테드, 유진, 산타, 로키, 오스틴
+#### Team 12 / DreamLog
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-morning-Team12-DreamLog)
+- Member : Eugene, Austin, Loki, Santa, Ted
 
 
 ### Group 5
-> Mentor : Saya, [Young](https://github.com/unnnyong)
+> Mentor : Saya, [Young](https://github.com/unnnyong)
 
-#### Team 13 / 0404
+#### Team 13
 - 🔗 Repository
-- Member : Henry, Rubik, Claire, Jose, ZENA, Doris
+- Member : Jose, Claire, Rubik, ZENA, Doris, Henry
 
-#### Team 14 /
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team14-YesAgreed)
-- Member : Lena, Diane, Kihyun, Heemoo, Molly, Marcus
+#### Team 14 / YesAgreed
 
-#### Team 15 / ffffff
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team15-Jihwaja)
-- Member : 단, 릴리, 린, 리나, MK, 헨리
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team14-YesAgreed)
+- Member : Diane, Marcus, Kihyun, HeeMoo, Molly, Lena
+
+#### Team 15 / Jihwaja
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team15-Jihwaja)
+- Member : Lina, Rin, Lily, Daaan, MK, Henry
 
 
 ### Group 6
 > Mentor : [Leeo](https://github.com/M1zz), [Ian](https://github.com/LeeSungNo-ian)
 
-#### Team 16 / 6공주
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-6gongju)
-- Member : 데이, 인트, 제레미, 조엘, 조이스, N.D
-
-#### Team 17 / 조버지와 딸랑구들
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team17-PaPaJOYs)
-- Member : 조이, 헬리아, 뉴욕, 썬, 올리브, 애쉬
-
-#### Team 18 / 검은 조직
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team18-sunghoyazaza)
-- Member : 커피, 채드, 레이, 피터(정), 피터(편), 제이
-
-
-## 🌝 Afternoon Session
-
-### Group 1 
-> Mentor : [Jason](https://github.com/jsonpassion), Dora 
-
-#### Team 1 / 아띠나래
+#### Team 16
 - 🔗 Repository
-- Member : 모아나, 쨈, 제이미, 돈, 우디, 머스크
+- Member : N.D, Int, Day, Jeremy, Joel, Joyce
 
-#### Team 2 / Horrible Things
+#### Team 17 / ForJOY
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team17-PaPaJOYs)
+- Member : Helia, Ash, Sun, NewYork, Joy, Olive
+
+#### Team 18 / SungHozaza
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team18-sunghoyazaza)
+- Member : Rei, Chad, Jay, Coffee, Peter, Peter
+
+
+
+## Afternoon Session
+
+### Group 1
+> Mentor : Dora, [Jason](https://github.com/jsonpassion)
+
+#### Team 1 / Atinarae
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Atinarae-1)
+- Member : Don, Jamie, Zam, Woody, Moana, Musk
+
+#### Team 2
 - 🔗 Repository
-- Member : 맥스, 제이크, 클리프, 바론
+- Member : MAX, Cliff, Baron, Jake
 
-#### Team 3 / 테크NO밸리
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-TEAM3-TechNoValley)
-- Member : 코리, 토마토, 써전, 하요, 지구, 미야
-
+#### Team 3 / TechNoValley
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-TEAM3-TechNoValley)
+- Member : Surgeon, Tomato, Miya, Hayo, Kori, Jigu
 
 ### Group 2
 > Mentor : Sup, [Lingo](https://github.com/lingostar), [Gommin](https://github.com/Joon-min)
 
-#### Team 4 / 新しい  アカデミーの リーダーズ
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team4-Atarashii)
-- Member : 헤이즐, 리앤, 스위머, 제리, 젝무
+#### Team 4 / Atarashii
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team4-Atarashii)
+- Member : Jeckmu, Swimmer, Lianne, Jerry, Hazel
 
-#### Team 5 / "여사"님의 하네S
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team5-Snooze)
-- Member : 그린, 푸들, 아지, 시아, 워니, 쏘니아
+#### Team 5 / Snooze
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team5-Snooze)
+- Member : Wonni, Azhy, Sonia, Green, Poodle, Sia
 
 #### Team 6 / 2중대 6소대
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2_2thCo.6thPlatoon)
-- Member : 완, 첼란, 썹, 모카, 가디, 하지메
-
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2_2thCo.6thPlatoon)
+- Member : Guardy, Hajime, Moca, SSup, Wan, Celan
 
 ### Group 3
 
-> Mentor : [Issac](https://github.com/DevKang), [Daisy](https://github.com/sujinlee0616), Rinda
+> Mentor : [Isaac](https://github.com/DevKang), [Daisy](https://github.com/sujinlee0616), Rinda
 
-#### Team 7 / 떡잎모함대
+#### Team 7
 - 🔗 Repository
-- Member : 제리, 웅, 예리미, 루비, 딴, 그리드
+- Member : Rubi, Greed, Jerry, yerimee, Ung, Ddan
 
-#### Team 8 / 한사랑산악회
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team8-Ssok)
-- Member : 지니, 소다, 핀, 스낵, CJ, 선데이
+#### Team 8 / 5YearsOldGap
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team8-5YearsOldGap)
+- Member : Soda, CJ, Sunday, Jinnie, Pin, Snack
 
-#### Team 9 / 근본
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-G3T9-EodiIndi)
-- Member : 구김, 차차, 망고, 브루니, 브라운, 씬디
-
+#### Team 9
+- 🔗 Repository
+- Member : GUGGIM, Cyndi, Chacha, mango, Brown, Bruni
 
 ### Group 4
 > Mentor : [Judy](https://github.com/manju-minji), [Jiku](https://github.com/seuljiku)
 
-#### Team 10 / 알파카
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team10-AlphaCar)
-- Member : 비누, 노바, 테오, 매들린, 조이, 노엘
+#### Team 10
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team10-AlphaCar)
+- Member : noel, Joy, Madeline, Theo, Nova, BINU
 
-#### Team 11 / 효자시장
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2023-MC2-A-TEAM11-HYOZA)
-- Member : 섀넌, 베니, 엘캡, 달릭, 올리, 제이
+#### Team 11 / HYOZA
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2023-MC2-A-TEAM11-HYOZA)
+- Member : Elcap, Darlic, Jay, Ollie, Shannon, Benny
 
-#### Team 12 / 快樂
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/Afternoon-MC2-Team12-Mappin)
-- Member : 키오, 코지, 쿵, 뵤, 옐슨, 수리
-
+#### Team 12 / Mappin
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team12-Mappin)
+- Member : kio, byo, Kozi, Yelson, Koong, Suri
 
 ### Group 5
-> Mentor : Saya, [Young](https://github.com/unnnyong)
+> Mentor : Saya, [Young](https://github.com/unnnyong)
 
-#### Team 13 /
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team13-Ddojeon)
-- Member : 올링, 비니, 데이빗, 채키, 준유, 알렉스
+#### Team 13 / 또전
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team13-Ddojeon)
+- Member : Alex, David, Biny, Junyoo, Chaekie, OLING
 
-#### Team 14 / 헬디
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team14-Heal.D)
-- Member : 모로, 허클베리, 시저, 용, 데미안
-
-#### Team 15 / 추사닮
+#### Team 14
 - 🔗 Repository
-- Member : 송에릭, 이에릭, 렛츠, 노아, 션, 구피
+- Member : Huckleberry, yong, Moro, Caesar, Demian
+
+#### Team 15
+- 🔗 Repository
+- Member : Lets, Eric, Eric, Goopy, Sean, Noah
 
 
 ### Group 6
 > Mentor : [Leeo](https://github.com/M1zz), [Ian](https://github.com/LeeSungNo-ian)
 
-#### Team 16 / 구석구석
+#### Team 16
 - 🔗 Repository
-- Member : 그레이스, 데키, 띠오, 에렌, 조조
+- Member : Theo, Grace, Eren, Deckie, JoJo
 
-#### Team 17 / 경야득
+#### Team 17
 - 🔗 Repository
-- Member : 안나, 로렌조, 미로, 해지, 리브, 메이
+- Member : Hazzy, May, Liv, Lorenzo, Anna, Miiiro
 
-#### Team 18 / 스파클
+#### Team 18
 - 🔗 Repository
-- Member : 제롬, 쥬쥬, 린, 코비, 터피, 나일라
+- Member : Juju, Zerom, Reene, Nyla, Toughie, Koby
