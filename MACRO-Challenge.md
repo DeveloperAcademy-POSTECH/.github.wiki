@@ -133,7 +133,7 @@
 
 ## Mentor Dora
 ### Team 8bit
-- 🔗 [Repository[8bit](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit)
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-TEAM-8bit)
 - Member : 꼬마, 린다, 류하, 예니, 레드, 엘리제, 이안, 도도
 
 <br>
