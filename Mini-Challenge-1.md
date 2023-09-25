@@ -16,6 +16,7 @@
 - 🔗 Repository
 - Member : 닐, 메이, 파스타, 레나, 케일리
 
+<br>
 
 ### Group 2
 > Mentor : Saya, God'swill
@@ -32,6 +33,7 @@
 - 🔗 Repository
 - Member : 포딩, 유스, 피컴파이, 쑤, 유니스
 
+<br>
 
 ### Group 3
 
@@ -49,6 +51,7 @@
 - 🔗 Repository
 - Member : 택, 하리, 맥스, 시로, 호야
 
+<br>
 
 ### Group 4
 > Mentor : [Gommin](https://github.com/Joon-min), [Jason](https://github.com/jsonpassion)
@@ -65,6 +68,7 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC1_Soomswim)
 - Member : 디너, 키, 제리, 에디, 테니, 리지
 
+<br>
 
 ### Group 5
 > Mentor : [Leeo](https://github.com/M1zz), [Judy](https://github.com/manju-minji)
@@ -81,6 +85,7 @@
 - 🔗 Repository
 - Member : 레브, 조이, 레이먼드, 아보, 세리
 
+<br>
 
 ### Group 6
 > Mentor : [Young](https://github.com/unnnyong), [Lingo](https://github.com/lingostar)
@@ -97,7 +102,7 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/Aik)
 - Member : 진, 밀리, 루미, 이브, 호종이
 
-
+<br>
 
 ## 🌝 Afternoon Session
 
@@ -106,16 +111,17 @@
 
 #### Team 1 / Staryle
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/baedalpot-ios)
-- Member : 로미, 빈, 미쯔, 초이, X, Raymond
+- Member : 로미, 빈, 미쯔, 초이, 엑스, 레이먼드
 
 #### Team 2 / CooC
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/CooC)
-- Member : 제로, 디기, 준, 디박, badger, 벤
+- Member : 제로, 디기, 준, 디박, 뱃져, 벤
 
 #### Team 3 / 콰이어트플레이스
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/one-two-tree)
 - Member : 데일, 니버, 져니, 레이븐, 홍기
 
+<br>
 
 ### Group 2
 > Mentor : Saya, God'swill
@@ -126,12 +132,13 @@
 
 #### Team 5 / 
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2022-DeveloperAcademy-MC1-Binggrae)
-- Member : 화나, jeni, Dino, 베리, 우디, 제리
+- Member : 화나, 제니, 디노, 베리, 우디, 제리
 
 #### Team 6 / Ppack
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/hacker-s-growth-iOS_swiftUI_healTea)
-- Member : Alice, Terry, Teddy, Guell, Thina
+- Member : 엘리스, 테리, 테디, 구엘, 티나
 
+<br>
 
 ### Group 3
 
@@ -139,7 +146,7 @@
 
 #### Team 7 / 겉바속촉
 - 🔗 Repository
-- Member : Hatchling, Luke, Lau, Sophie, Vihaan, drogba
+- Member : 헤츨링, 루크, 라우, 소피, 비한, 드록바
 
 #### Team 8 / FinishLine
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/FinishLine-Buy-or-not)
@@ -147,15 +154,16 @@
 
 #### Team 9 / 교
 - 🔗 Repository
-- Member : EllyJ, Dodo, Jessica, San, Toby
+- Member : 엘리제, 도도, 제시카, 산, 토비
 
+<br>
 
 ### Group 4
 > Mentor : [Gommin](https://github.com/Joon-min), [Jason](https://github.com/jsonpassion)
 
 #### Team 10 
 - 🔗 Repository
-- Member : 세그, 류하, 린다, Coin, 예니, 최홍준
+- Member : 세그, 류하, 린다, 코인, 예니, 최홍준
 
 #### Team 11 
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MVP_Bobmongus)
@@ -165,6 +173,7 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/come-back-home)
 - Member : 지오, 다나, 건, 로운, 티모
 
+<br>
 
 ### Group 5
 > Mentor : [Leeo](https://github.com/M1zz), [Judy](https://github.com/manju-minji)
@@ -181,6 +190,7 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/KnifeInJeju)
 - Member : 주주, 에반, 제이든, 이브, 칼리
 
+<br>
 
 ### Group 6
 > Mentor : [Young](https://github.com/unnnyong), [Lingo](https://github.com/lingostar)
@@ -195,4 +205,4 @@
 
 #### Team 18 / FiveOwls
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/WiKi-Map)
-- Member : 공돌, 펠릭스, 레티샤, 혹서, Robin
+- Member : 공돌, 펠릭스, 레티샤, 혹서, 로빈
