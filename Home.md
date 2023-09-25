@@ -28,12 +28,12 @@
 
 #### 1. Challenge
 
-[[MACRO Challenge]]   
-[[Nano Challenge 2]]   
-[[Mini Challenge 3]]   
-[[Mini Challenge 2]]   
-[[Nano Challenge 1]]   
-[[Mini Challenge 1]]
+[[2022 MACRO Challenge]]   
+[[2022 Nano Challenge 2]]   
+[[2022 Mini Challenge 3]]   
+[[2022 Mini Challenge 2]]   
+[[2022 Nano Challenge 1]]   
+[[2022 Mini Challenge 1]]
 
 <br>
 
