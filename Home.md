@@ -30,10 +30,10 @@
 
 [[MACRO Challenge]]   
 [[Nano Challenge 2]]   
-[[MiniChallenge 3]]   
-[[MiniChallenge 2]]   
+[[Mini Challenge 3]]   
+[[Mini Challenge 2]]   
 [[Nano Challenge 1]]   
-[[MiniChallenge 1]]
+[[Mini Challenge 1]]
 
 <br>
 
