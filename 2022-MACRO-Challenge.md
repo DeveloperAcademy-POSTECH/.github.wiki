@@ -7,12 +7,14 @@
 - Member : 요셉, 그리즐리, 노아, 사이먼, 켈리, 티모, 도피
     
 <br>
+<br>
 
 ## Mentor [Judy](https://github.com/manju-minji)
 ### Team GetARock
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-GetARock)
 - Member : 노엘, 스누피, 시로, 유니스, 알로라, 이브, 태니, 머피
 
+<br>
 <br>
 
 ## Mentor Dora
@@ -21,12 +23,15 @@
 - Member : 아셔, 유스, 찰리, 루미, 포딩, 우디, 규
 
 <br>
+<br>
+
 
 ## Mentor Saya
 ### Team 
 - 🔗 Repository
 - Member : 너울, 메이, 제로, 닐, 데이크
 
+<br>
 <br>
 
 ## Mentor [Jiku](https://github.com/seuljiku)
@@ -35,12 +40,14 @@
 - Member : 스마일, 레이, 리비, 그라운드, 워니
 
 <br>
+<br>
 
 ## Mentor Godswill
 ### Team EarthValley80
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-EarthValley80)
 - Member : 잭, 브라운, 듀나, 다온, 베리, 리오
 
+<br>
 <br>
 
 ## Mentor [Vivi](https://github.com/YebinKim)
@@ -57,6 +64,7 @@
 - Member : 키, 택, 놔스닥, 닉, 쉐리, 조이, 하루
 
 <br>
+<br>
 
 ## Mentor [Isaac](https://github.com/DevKang)
 ### Team NoPower 
@@ -71,6 +79,7 @@
 - 🔗 Repository
 - Member : 디너, 에디, 미뉴
 
+<br>
 <br>
 
 ## Mentor [Gommin](https://github.com/Joon-min)
@@ -101,6 +110,7 @@
 - Member : 데일, 제다이, 제리, 저니, 에버렛, 로빈
 
 <br>
+<br>
 
 ## Mentor Saya
 ### Team 
@@ -112,12 +122,14 @@
 - Member : 데이비드, 마이즈
 
 <br>
+<br>
 
 ## Mentor [Lingo](https://github.com/lingostar)
 ### Team TDAA
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-TeamID-TDAA)
 - Member : 드록바, 산, 라우, 해츨링, 칼리
 
+<br>
 <br>
 
 ## Mentor [Leeo](https://github.com/M1zz)
@@ -130,6 +142,7 @@
 - Member : 앤더스, 오션, 샤샤, 혹서, 랑
 
 <br>
+<br>
 
 ## Mentor Dora
 ### Team 8bit
@@ -137,12 +150,14 @@
 - Member : 꼬마, 린다, 류하, 예니, 레드, 엘리제, 이안, 도도
 
 <br>
+<br>
 
 ## Mentor God's Will
 ### Team 
 - 🔗 Repository
 - Member : 개리, 테리, 쿠키, 서담, 안나, 티나, 밀키
 
+<br>
 <br>
 
 ## Mentor [Jason](https://github.com/jsonpassion)
@@ -155,12 +170,14 @@
 - Member : 레이먼드, 공돌, 미쯔, 민초, 비한, 융식
 
 <br>
+<br>
 
 ## Mentor [Judy](https://github.com/manju-minji)
 ### Team 
 - 🔗 Repository
 - Member : 소이, 할로겐, 로미, 그린, 엘리, 홍기
 
+<br>
 <br>
 
 ## Mentor [Daisy](https://github.com/sujinlee0616)
@@ -176,6 +193,7 @@
 - 🔗 Repository
 - Member : 스티브, 빈, 화나, 제시카, 디기
 
+<br>
 <br>
 
 ## Mentor [Jiku](https://github.com/seuljiku)
