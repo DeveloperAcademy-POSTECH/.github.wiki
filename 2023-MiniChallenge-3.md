@@ -23,6 +23,9 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team3-GrayMa)
 - Member : 마커스(Marcus), 애쉬(Ash), 규니(Gyunni), 유빈(Yubin), 래쉬(Rash), 앤디 (Andy)
 
+<br>
+<br>
+
 ### Group 2
 > Mentor : Isaac, Daisy, Saya
 
@@ -40,6 +43,9 @@
 > iOS, WatchOS - 평소에 운동할 시간이 없는 사람들에게 짬짬이 할 수 있는 계단 오르기 운동의 즐거움을 알려주어 동기부여를 주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/mc3-team6-nspu)
 - Member : 제이 이동재(Jay), 제트(zett), 디온(Dion), 말티(Malty), 산타(Santa), 올리브(Olive)
+
+<br>
+<br>
 
 ### Group 3
 > Mentor : Judy, Gommin
@@ -60,6 +66,9 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team9-F4)
 - Member : 배찌(Bazzi), 다나(Dana), 레이(Rei), 승(Seng), 다이엔(Diane), 테드(Ted)
 
+<br>
+<br>
+
 ### Group 4
 > Mentor : Sup, [Young](https://github.com/unnnyong)
 
@@ -78,6 +87,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team12-MeDrop/)
 - Member : 릴리(Lily), 호제(Jose), 카일(Kayle), 젤리빈(JellyBeen), 제이 이재석(Jay), 벤틀리(Bentley)
 
+<br>
+<br>
 
 ### Group 5
 > Mentor : Lingo, Dora, Ian
@@ -97,6 +108,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team15-RockStars)
 - Member : 웨슬리(Wesley), 제나(ZENA), 제레미(Jeremy), 파인(Pine), 구찌(gucci)
 
+<br>
+<br>
 
 ### Group 6
 > Mentor : Jason, Rinda
@@ -116,7 +129,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3_Team18_Ewook-IDLE)
 - Member : 라딘(Radin), 루빅(Rubik), 채드(Chad), 유진(Eugene), 젠(Jen), 엠케이(MK)
 
----
+<br>
+<br>
 
 ## Afternoon Session
 
@@ -138,6 +152,9 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team3-DaejeonPeople)
 - Member : 허클베리(Huckleberry), 스낵(Snack), 우디(Woody), 푸들(Poodle), 미로(Miiiro), 제리(Jerry) (여)
 
+<br>
+<br>
+
 ### Group 2
 > Mentor : Isaac, Daisy, Saya
 
@@ -155,6 +172,9 @@
 > iOS - 연인에게 좋아하는 마음을 차곡차곡 모아서 일정시기에 효과적인 방법으로 전달하는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team6-MutekiNoIdoruPricura)
 - Member : 스위머(Swimmer), 용(yong), 썬데이(Sunday), 잼(Zam), 써전(Surgeon), 터피(Toughie)
+
+<br>
+<br>
 
 ### Group 3
 > Mentor : Judy, Gommin
@@ -175,6 +195,9 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team9-BALANCEIAGA)
 - Member : 워니(Wonni), 모카(Moca), 린(Reene), 씨제이(CJ), 레츠(Lets), 달릭(Darlic)
 
+<br>
+<br>
+
 ### Group 4
 > Mentor : Sup, [Young](https://github.com/unnnyong)
 
@@ -192,6 +215,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team12-PeepPeep/)
 - Member : 수리(Suri), 맥스(MAX), 하지메(Hajime), 노아(Noah), 브라운(Brown)
 
+<br>
+<br>
 
 ### Group 5
 > Mentor : Lingo, Dora, Ian
@@ -211,6 +236,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-G5T15-DreamEgg)
 - Member : 토마토(Tomato), 비니(Biny), 차차(Chacha), 첼란(Celan), 그레이스(Grace)
 
+<br>
+<br>
 
 ### Group 6
 > Mentor : Jason, Rinda
