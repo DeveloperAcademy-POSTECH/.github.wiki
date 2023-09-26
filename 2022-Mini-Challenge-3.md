@@ -21,6 +21,7 @@
 - Member : 스누피 / Snoopy, 데이크 / Dake, 듀나 / Duna, 닉 / Nick (김승윤), 스킵 / Skipp
 
 <br>
+<br>
 
 ### Group 2
 > Mentor : [Isaac](https://github.com/DevKang), [Jiku](https://github.com/seuljiku), Godswill
