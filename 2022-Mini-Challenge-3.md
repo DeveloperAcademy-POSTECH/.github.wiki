@@ -43,6 +43,7 @@
 - Member : 에디 / Eddy, 케일리 / Keily, 쉐리 / Sherry, 이솝 / Aesop, 리비 / Livvy
 
 <br>
+<br>
 
 ### Group 3
 
@@ -65,6 +66,7 @@
 - Member : 유스 / Youth, 히로 / Hiro, 레브 / Rev, 모니카 / Monica, 밀러 / Miller
 
 <br>
+<br>
 
 ### Group 4
 > Mentor : [Gommin](https://github.com/Joon-min), [Vivi](https://github.com/YebinKim)
@@ -82,6 +84,7 @@
 - Member : 에코 / Ekko, 스마일 / Smile, 포딩 / Poding, 켈리 / Kelly, 요셉 / Yo-Sep
 
 <br>
+<br>
 
 ### Group 5
 > Mentor : [Young](https://github.com/unnnyong), Saya
@@ -98,6 +101,7 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team-18-Momin)
 - Member : 메이브 / Maeve, 택 / Taek, 다니 / Dani, 호종이 / Hojonge, 민 / Min
 
+<br>
 <br>
 
 ## 🌝 Afternoon Session
@@ -122,6 +126,7 @@
 - Member : 사샤 / Sasha, 에반 / Evan, 엑스 / X, 린다 / Rinda, 베테브 / bethev
 
 <br>
+<br>
 
 ### Group 2
 > Mentor : [Isaac](https://github.com/DevKang), [Jiku](https://github.com/seuljiku), Godswill
@@ -142,6 +147,7 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-STUDI-REBORN)
 - Member : 초이 / Choi, 건 / Gun, 스템 / Stem, 디기 / Digi, 케이 / K
 
+<br>
 <br>
 
 ### Group 3
@@ -165,6 +171,7 @@
 - Member : 소피 / Sophie, 코인 / Coin, 루이 / Louie, 그린 / green, 레티샤 / Leticia
 
 <br>
+<br>
 
 ### Group 4
 > Mentor : [Gommin](https://github.com/Joon-min), [Vivi](https://github.com/YebinKim)
@@ -181,6 +188,7 @@
 - 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/MC3-Team15-Wavegram)
 - Member : 밀키 / Milky, 우디 / Woody, 드록바 / drogba, 앨리스 / Alice, 레이먼드 / Raymond
 
+<br>
 <br>
 
 ### Group 5
