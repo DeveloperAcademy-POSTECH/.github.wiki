@@ -1,5 +1,5 @@
 #### [🌞 Morning Session](#🌞-Morning-Session)
-#### [🌝 Afternoon Session](#Afternoon-Session)
+#### [🌝 Afternoon Session](#🌝-Afternoon-Session)
 
 ---
 
@@ -132,7 +132,7 @@
 <br>
 <br>
 
-## Afternoon Session
+## 🌝 Afternoon Session
 
 ### Group 1
 > Mentor : Jiku, Leeo
