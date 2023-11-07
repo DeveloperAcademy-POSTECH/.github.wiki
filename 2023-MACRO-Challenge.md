@@ -1,0 +1,240 @@
+#### [🌞 Morning Session](#🌞-Morning-Session)
+#### [🌝 Afternoon Session](#🌝-Afternoon-Session)
+
+---
+
+## 🌞 Morning Session
+
+### Group 1
+> Mentor : Gommin, Issac
+
+#### Team alt+tab
+> 
+- [🔗 Repository]()
+- Member : 기현, 뉴욕, 기영, 파인, 오션(남), 루빅, 조이, 산타
+
+#### Team LGBTQ
+> 
+- [🔗 Repository]()
+- Member : 오션(여), 수, 제트, 제레미, 데이
+
+<br>
+<br>
+
+### Group 2
+> Mentor : Sup, Judy, Rinda
+
+#### Team 낭만 러너 동글이
+> 
+- [🔗 Repository]()
+- Member : 화은, 유빈, 파도, 래쉬, 앤디, 조이스
+
+#### Team 정다운 남매들
+> 
+- [🔗 Repository]()
+- Member : 피터(정), 그레이스, 조엘, 카일, 썬, 웨스트
+
+<br>
+<br>
+
+### Group 3
+> Mentor : Daisy, Jiku
+
+#### Team 허니뱃져 Honey Badger
+> 
+- [🔗 Repository]()
+- Member : 블망, 제이, 루나, 말티, 베리, 엠케이
+
+#### Team 빛이나는 솔로
+> 
+- [🔗 Repository]()
+- Member : 신디, 산, 솔
+
+<br>
+<br>
+
+### Group 4
+> Mentor : Young, Saya
+
+#### Team 새회사 
+> 
+- [🔗 Repository]()
+- Member : 인트, 리나, 이든, 디온, 몰리, 유진, 올리브, 애월
+
+#### Team 보스턴고사리 Boston Gosari(fern) 
+> 
+- [🔗 Repository]()
+- Member : 우주, 다나, 헬리아, 타일러, 시즈, 하니, 오스틴
+
+#### Team 어벤저스 
+> 
+- [🔗 Repository]()
+- Member : 라빈, 무호, 클레어, 준, 탐라
+
+#### Team 구룡포 
+> 
+- [🔗 Repository]()
+- Member : (포항)헨리, 단, 웨슬리, 호제, 구찌
+
+#### Team 유목민 You-mok-min (Nomad) 
+> 
+- [🔗 Repository]()
+- Member : 올리버, 페페, 해나, 니코, 도리스
+
+<br>
+<br>
+
+### Group 5
+> Mentor : Jason, Ian
+
+#### Team Wind-up
+> 
+- [🔗 Repository]()
+- Member : 예나, 린, 용팔이, 채드, 커피, 앤, 사무엘, 로키
+
+#### Team 좋좋소
+> 
+- [🔗 Repository]()
+- Member : 배찌, 레이, 우니, 테드, 젤리빈, 젠
+
+#### Team Arts
+> 
+- [🔗 Repository]()
+- Member : 마커스, 퍼피, 리나, 워커, 엔디, 데이비드 고긴스
+
+#### Team Ampersand &
+> 
+- [🔗 Repository]()
+- Member : 제나, 가온, 로이스, 릴리, 플린, (마포)헨리
+
+#### Team Abloom
+> 
+- [🔗 Repository]()
+- Member : 리아, 라딘, 규니, 제이, 벤틀리
+
+#### Team 쏘타트업(Think + Startup)
+> 
+- [🔗 Repository]()
+- Member : 애쉬, 류, 끌라우, 피터(편)
+
+<br>
+<br>
+
+## 🌝 Afternoon Session
+
+### Group 1
+> Mentor : Gommin, Issac
+
+#### Team ALL WAY
+> 
+- [🔗 Repository]()
+- Member : 매들린, 모카, 첼란, 지구, 리앤, 코비, 레츠
+
+#### Team Nutty
+> 
+- [🔗 Repository]()
+- Member : 제이미, 비니, 준유, 가디, 비누, 미야, 에렌
+
+#### Team 블루 피리어드 클럽
+> 
+- [🔗 Repository]()
+- Member : 차차, 띠오, 브라운, 구김
+
+<br>
+<br>
+
+### Group 2
+> Mentor : Isaac, Daisy, Saya
+
+#### Team 호돌이
+> 
+- [🔗 Repository]()
+- Member : 에릭, 망고, 터피, 쏘니아, 브루니, 제리
+
+#### Team 콤바인 Combine
+> 
+- [🔗 Repository]()
+- Member : 헤이즐, 조이, 리브, 노아, 션, 안나
+
+#### Team 과메기 숙성단
+> 
+- [🔗 Repository]()
+- Member : 지니, 올링, 채키, 쥬쥬, 뵤, 웅, 키오
+
+#### Team 폴윈
+> 
+- [🔗 Repository]()
+- Member : 하요, 그레이스, 엘캡, 달릭, 섀넌, 제이, 베니
+
+#### Team 이호선
+> 
+- [🔗 Repository]()
+- Member : 소다, 핀, 썬데이, 스낵, 씨제이, 우디, 시아
+
+<br>
+<br>
+
+### Group 3
+> Mentor : Daisy, Jiku
+
+#### Team Booster
+> 
+- [🔗 Repository]()
+- Member : 노바, 모로, 시저, 허클베리, 잼
+
+#### Team OFO
+> 
+- [🔗 Repository]()
+- Member : 하지메, 푸들, 딴, 코지
+
+#### Team 티라미수
+> 
+- [🔗 Repository]()
+- Member : 써전, 미로
+
+#### Team 포스텍
+> 
+- [🔗 Repository]()
+- Member : 그리드, 썹, 조조, 클리프
+
+<br>
+<br>
+
+### Group 4
+> Mentor : Leeo, Dora
+
+#### Team 창조적 팔
+> 
+- [🔗 Repository]()
+- Member : 수리, 로렌조, 나일라, 워니, 그린, 해지, 머스크, 옐슨
+
+#### Team 유자차에 휘핑크림
+> 
+- [🔗 Repository]()
+- Member : 토마토, 완, 제리, 제롬, 코리, 모아나
+
+#### Team 1010
+> 
+- [🔗 Repository]()
+- Member : 씬디, 에릭, 예림, 테오, 아지
+
+#### Team 기어코
+> 
+- [🔗 Repository]()
+- Member : 스위머, 데이빗, 알렉스, 올리, 젝무
+
+#### Team
+> 
+- [🔗 Repository]()
+- Member : 돈, 노엘, 바론
+
+#### Team
+> 
+- [🔗 Repository]()
+- Member : 맥스
+
+#### Team
+> 
+- [🔗 Repository]()
+- Member : 메이
+
