@@ -5,7 +5,8 @@
 
 #### 1. Challenge
 
-[[2023 MACRO Challenge]] 
+[[2023 MACRO Challenge]]
+
 2023 Nano Challenge 2  
 [[2023 MiniChallenge 3]]  
 2023 Nano Challenge 1  
