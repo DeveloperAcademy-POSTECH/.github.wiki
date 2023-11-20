@@ -18,7 +18,7 @@
 
 <br>
 
-#### 3. Apps on the App Store
+[[3. Apps on the App Store]]
 
 <br>
 
