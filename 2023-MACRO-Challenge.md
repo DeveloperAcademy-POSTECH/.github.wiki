@@ -47,7 +47,7 @@
 
 #### Team 빛이나는 솔로
 > 
-- 🔗 Repository
+- [🔗 Repository](https://github.com/HansolWorld/eazy_cal.git)
 - Member : 신디, 산, 솔
 
 <br>
