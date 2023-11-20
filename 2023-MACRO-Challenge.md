@@ -103,8 +103,8 @@
 
 #### Team Ampersand &
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team15-Ampersand)
-- Member : 제나, 가온, 로이스, 릴리, 플린, (마포)헨리
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team15-Ampersand), [더 알아보기](https://developeracademy.postech.ac.kr/project/m15)
+- Member : 제나, 가온, 로이스, 릴리, 플린, (마포)헨리ㄷ
 
 #### Team Abloom
 > 
