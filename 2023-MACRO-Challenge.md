@@ -234,6 +234,7 @@
 
 #### Team
 > 
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team16-Donbanock)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/a16)
 - Member : 돈, 노엘, 바론
 
