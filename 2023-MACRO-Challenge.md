@@ -58,7 +58,6 @@
 
 #### Team 새회사 
 > 
-- 🔗 Repository
 - Member : 인트, 리나, 이든, 디온, 몰리, 유진, 올리브, 애월
 
 #### Team 보스턴고사리 Boston Gosari(fern) 
@@ -148,7 +147,6 @@
 
 #### Team 호돌이
 > 
-- 🔗 Repository
 - Member : 에릭, 망고, 터피, 쏘니아, 브루니, 제리
 
 #### Team 콤바인 Combine
