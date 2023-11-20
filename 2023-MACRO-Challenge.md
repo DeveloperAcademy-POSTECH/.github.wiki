@@ -10,12 +10,12 @@
 
 #### Team alt+tab
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-AltTabSoft)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-AltTabSoft), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m1) 
 - Member : 기현, 뉴욕, 기영, 파인, 오션(남), 루빅, 조이, 산타
 
 #### Team LGBTQ
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-AhnNyeong)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-AhnNyeong), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m20)
 - Member : 오션(여), 수, 제트, 제레미, 데이
 
 <br>
@@ -26,12 +26,12 @@
 
 #### Team 낭만 러너 동글이
 > 
-- 🔗 Repository
+- [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m3)
 - Member : 화은, 유빈, 파도, 래쉬, 앤디, 조이스
 
 #### Team 정다운 남매들
 > 
-- 🔗 Repository
+- [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m4)
 - Member : 피터(정), 그레이스, 조엘, 카일, 썬, 웨스트
 
 <br>
@@ -42,7 +42,7 @@
 
 #### Team 허니뱃져 Honey Badger
 > 
-- 🔗 Repository
+- [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m5)
 - Member : 블망, 제이, 루나, 말티, 베리, 엠케이
 
 #### Team 빛이나는 솔로
@@ -58,26 +58,27 @@
 
 #### Team 새회사 
 > 
+- [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m7)
 - Member : 인트, 리나, 이든, 디온, 몰리, 유진, 올리브, 애월
 
 #### Team 보스턴고사리 Boston Gosari(fern) 
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-BostonGosari)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-BostonGosari), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m8)
 - Member : 우주, 다나, 헬리아, 타일러, 시즈, 하니, 오스틴
 
 #### Team 어벤저스 
 > 
-- 🔗 Repository
+- [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m9)
 - Member : 라빈, 무호, 클레어, 준, 탐라
 
 #### Team 구룡포 
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team10-Guryongpo)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team10-Guryongpo), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m10)
 - Member : (포항)헨리, 단, 웨슬리, 호제, 구찌
 
 #### Team 유목민 You-mok-min (Nomad) 
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team11-UMM)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team11-UMM), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m11)
 - Member : 올리버, 페페, 해나, 니코, 도리스
 
 <br>
@@ -88,12 +89,12 @@
 
 #### Team Wind-up
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-WindUp)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-WindUp), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m12)
 - Member : 예나, 린, 용팔이, 채드, 커피, 앤, 사무엘, 로키
 
 #### Team 좋좋소
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-DGC)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-DGC), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m13)
 - Member : 배찌, 레이, 우니, 테드, 젤리빈, 젠
 
 #### Team Arts
@@ -103,12 +104,12 @@
 
 #### Team Ampersand &
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team15-Ampersand), [더 알아보기](https://developeracademy.postech.ac.kr/project/m15)
-- Member : 제나, 가온, 로이스, 릴리, 플린, (마포)헨리ㄷ
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team15-Ampersand), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m15)
+- Member : 제나, 가온, 로이스, 릴리, 플린, (마포)헨리
 
 #### Team Abloom
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team16-ABloom)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team16-ABloom), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/m16)
 - Member : 리아, 라딘, 규니, 제이, 벤틀리
 
 #### Team 쏘타트업(Think + Startup)
@@ -126,12 +127,12 @@
 
 #### Team ALL WAY
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-ALLWAY)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-ALLWAY), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/a1)
 - Member : 매들린, 모카, 첼란, 지구, 리앤, 코비, 레츠
 
 #### Team Nutty
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team2-Nutty)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team2-Nutty), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/a2)
 - Member : 제이미, 비니, 준유, 가디, 비누, 미야, 에렌
 
 #### Team 블루 피리어드 클럽
@@ -182,7 +183,7 @@
 
 #### Team OFO
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team10-Pivoters)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team10-Pivoters), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/a10)
 - Member : 하지메, 푸들, 딴, 코지
 
 #### Team 티라미수
@@ -208,7 +209,7 @@
 
 #### Team 유자차에 휘핑크림
 > 
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team13-SplitIt)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team13-SplitIt), [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/a13)
 - Member : 토마토, 완, 제리, 제롬, 코리, 모아나
 
 #### Team 1010
@@ -223,7 +224,7 @@
 
 #### Team
 > 
-- 🔗 Repository
+- [👀 더 알아보기](https://developeracademy.postech.ac.kr/project/a16)
 - Member : 돈, 노엘, 바론
 
 #### Team
