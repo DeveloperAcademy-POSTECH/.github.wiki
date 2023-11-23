@@ -9,7 +9,7 @@
 > Mentor : Gommin, Issac
 
 #### Team alt+tab
-> 
+> 귀여운 고양이들의 “슬기로운 레지스탕스 라이프” 모바일 캐주얼 액션게임
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-AltTabSoft)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m1) 
 - Member : 기현, 뉴욕, 기영, 파인, 오션(남), 루빅, 조이, 산타
