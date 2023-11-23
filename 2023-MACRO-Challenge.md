@@ -15,7 +15,7 @@
 - Member : 기현, 뉴욕, 기영, 파인, 오션(남), 루빅, 조이, 산타
 
 #### Team LGBTQ
-> 
+> 발달 장애 여성이 월경 주기와 증상을 스스로 입력하고, 각 사회 복지사가 담당하는 여성 발달 장애인들의 월경 주기와 증상(symptom)을 한 눈에 파악하는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-AhnNyeong)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m20)
 - Member : 오션(여), 수, 제트, 제레미, 데이
@@ -27,12 +27,12 @@
 > Mentor : Sup, Judy, Rinda
 
 #### Team 낭만 러너 동글이
-> 
+> 키워드를 선택하면 쉽고 빠르게 인스타그램 피드 캡션을 작성해주는 앱
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m3)
 - Member : 화은, 유빈, 파도, 래쉬, 앤디, 조이스
 
 #### Team 정다운 남매들
-> 
+> 이미지 기반으로 인쇄사를 검색하고 작품을 공유하는 인쇄 커뮤니티
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m4)
 - Member : 피터(정), 그레이스, 조엘, 카일, 썬, 웨스트
 
@@ -43,12 +43,12 @@
 > Mentor : Daisy, Jiku
 
 #### Team 허니뱃져 Honey Badger
-> 
+> PDF 페이지를 Numbers에 손쉽게 배치해 수업 자료 제작에 도움을 주는 Mac용 앱
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m5)
 - Member : 블망, 제이, 루나, 말티, 베리, 엠케이
 
 #### Team 빛이나는 솔로
-> 
+> n잡러를 위한 Todo calendar
 - [🔗 Repository](https://github.com/HansolWorld/eazy_cal.git)
 - Member : 신디, 산, 솔
 
@@ -59,30 +59,30 @@
 > Mentor : Young, Saya
 
 #### Team 새회사 
-> 
+> 당신의 KBO 최애 영상을 공유하는 숏폼 공유 플랫폼
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m7)
 - Member : 인트, 리나, 이든, 디온, 몰리, 유진, 올리브, 애월
 
 #### Team 보스턴고사리 Boston Gosari(fern) 
-> 
+> Run up! It will be a masterpiece!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-BostonGosari)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m8)
 - Member : 우주, 다나, 헬리아, 타일러, 시즈, 하니, 오스틴
 
 #### Team 어벤저스 
-> 
+> 일본 여행 준비와 교통수단 예매를 도와주는 앱
 - [🔗 Repository](https://github.com/marvelize/zapass_iOS)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m9)
 - Member : 라빈, 무호, 클레어, 준, 탐라
 
 #### Team 구룡포 
-> 
+> 축구 경기 데이터 분석을 통해 동네 축구선수에서 프로 축구선수 되기!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team10-Guryongpo)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m10)
 - Member : (포항)헨리, 단, 웨슬리, 호제, 구찌
 
 #### Team 유목민 You-mok-min (Nomad) 
-> 
+> 배낭 여행자의 무거운 양손 대신 음성으로 기록하는 똑똑한 여행 가계부
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team11-UMM)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m11)
 - Member : 올리버, 페페, 해나, 니코, 도리스
@@ -94,35 +94,35 @@
 > Mentor : Jason, Ian
 
 #### Team Wind-up
-> 
+> 객관적인 피드백을 통해 발표 전달력 향상을 도와주는 서비스
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-WindUp)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m12)
 - Member : 예나, 린, 용팔이, 채드, 커피, 앤, 사무엘, 로키
 
 #### Team 좋좋소
-> 
+> 지인들과 카풀 시 소통을 도와주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-DGC)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m13)
 - Member : 배찌, 레이, 우니, 테드, 젤리빈, 젠
 
 #### Team Arts
-> 
+> 공무원 문제풀이 앱, 자기확언을 통한 자기성장 앱
 - Member : 마커스, 퍼피, 리나, 워커, 엔디, 데이비드 고긴스
 
 #### Team Ampersand &
-> 
+> 그리드 시스템을 이용한 직관적인 플래닝 툴
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team15-Ampersand)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m15)
 - Member : 제나, 가온, 로이스, 릴리, 플린, (마포)헨리
 
 #### Team Abloom
-> 
+> 예신이, 예랑이가 함께 써나가는 둘만의 결혼 문답 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team16-ABloom)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m16)
 - Member : 리아, 라딘, 규니, 제이, 벤틀리
 
 #### Team 쏘타트업(Think + Startup)
-> 
+> CLUE - 성인 ADHD 증상을 트래킹하여 나만의 맞춤 치료법을 찾는 앱
 - Member : 애쉬, 류, 끌라우, 피터(편)
 
 <br>
