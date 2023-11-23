@@ -134,19 +134,19 @@
 > Mentor : Gommin, Issac
 
 #### Team ALL WAY
-> 
+> 청각장애인은 필담으로 전달하고, 상대방의 목소리는 텍스트로 확인해 자연스러운 대화를 이어주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-ALLWAY)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/a1)
 - Member : 매들린, 모카, 첼란, 지구, 리앤, 코비, 레츠
 
 #### Team Nutty
-> 
+> 80만 치매돌봄 보호자를 위한 복지 혜택 도우미
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team2-Nutty)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/a2)
 - Member : 제이미, 비니, 준유, 가디, 비누, 미야, 에렌
 
 #### Team 블루 피리어드 클럽
-> 
+> 한국으로 오는 비행기 안에서 한글을 읽는 법을 가르쳐주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team3-BluePeriodClub)
 - Member : 차차, 띠오, 브라운, 구김
 
@@ -157,25 +157,25 @@
 > Mentor : Isaac, Daisy, Saya
 
 #### Team 호돌이
-> 
+> 효율적인 회의 진행을 도와주는 앱
 - Member : 에릭, 망고, 터피, 쏘니아, 브루니, 제리
 
 #### Team 콤바인 Combine
-> 
+> 전래동화를 접목한 저시력 시각장애 학생들을 위한 코딩 교육 서비스
 - Member : 헤이즐, 조이, 리브, 노아, 션, 안나
 
 #### Team 과메기 숙성단
-> 
+> 춤 동선을 손쉽게 따고 디렉팅 할 수 있도록 돕는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team6-QED)
 - Member : 지니, 올링, 채키, 쥬쥬, 뵤, 웅, 키오
 
 #### Team 폴윈
-> 
+> 단 몇 줄로 하루를 그려주는 AI 그림일기 서비스, O:hwa
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team7-FallWin)
 - Member : 하요, 그레이스, 엘캡, 달릭, 섀넌, 제이, 베니
 
 #### Team 이호선
-> 
+> 살까 말까? 중고등학생의 소비고민을 해소해주기 위한 투표 서비스
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team8-2HoSun)
 - Member : 소다, 핀, 썬데이, 스낵, 씨제이, 우디, 시아
 
@@ -186,12 +186,12 @@
 > Mentor : Daisy, Jiku
 
 #### Team Booster
-> 
+> 비플, 피트니스 인플루언서의 일일 운동 루틴 구독 플랫폼
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-Booster-Temp)
 - Member : 노바, 모로, 시저, 허클베리, 잼
 
 #### Team OFO
-> 
+> 풋살러들이 '오풋완'을 만들고 공유할 수 있게 도와주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team10-Pivoters)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/a10)
 - Member : 하지메, 푸들, 딴, 코지
@@ -201,7 +201,7 @@
 - Member : 써전, 미로
 
 #### Team 포스텍
-> 
+> 공부자료를 간단하게 빈칸화해서 암기를 도와주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Afternoon-Team11-FoursTech-Blank)
 - Member : 그리드, 썹, 조조, 클리프
 
@@ -212,37 +212,37 @@
 > Mentor : Leeo, Dora
 
 #### Team 창조적 팔
-> 
+> 세트리스트를 활용하여 사람들이 더 나은 공연 경험을 할 수 있게 도와주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team12-Creative8)
 - Member : 수리, 로렌조, 나일라, 워니, 그린, 해지, 머스크, 옐슨
 
 #### Team 유자차에 휘핑크림
-> 
+> 각자 먹고 마신만큼, 똑똑한 정산을 도와주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team13-SplitIt)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/a13)
 - Member : 토마토, 완, 제리, 제롬, 코리, 모아나
 
 #### Team 1010
-> 
+> 세상의 모든 막걸리 정보를 내 손안에
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-1010)
 - Member : 씬디, 에릭, 예림, 테오, 아지
 
 #### Team 기어코
-> 
+> 이유식의 초기부터 후기까지, 우리아이 시기에 딱 맞게 플래닝하고 기록해요!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team15-GearCo)
 - Member : 스위머, 데이빗, 알렉스, 올리, 젝무
 
-#### Team
-> 
+#### Team Donbanock
+> 길거리 공연의 관객과 아티스트의 연결고리
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team16-Donbanock)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/a16)
 - Member : 돈, 노엘, 바론
 
-#### Team
-> 
+#### Team 맥스
+> 청소년을 위한 여행 앱
 - Member : 맥스
 
-#### Team
-> 
+#### Team 십잡스
+> 집안일을 즐겁게 참여할 수 있게 해주는 가족 커뮤니케이션 앱
 - Member : 메이
 
