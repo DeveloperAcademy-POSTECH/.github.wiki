@@ -17,7 +17,7 @@
 #### Team LGBTQ
 > 발달 장애 여성이 월경 주기와 증상을 스스로 입력하고, 각 사회 복지사가 담당하는 여성 발달 장애인들의 월경 주기와 증상(symptom)을 한 눈에 파악하는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-AhnNyeong)
-- [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m20)
+- [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m2)
 - Member : 오션(여), 수, 제트, 제레미, 데이
 
 <br>
