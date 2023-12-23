@@ -49,7 +49,6 @@
 
 #### Team 빛이나는 솔로
 > n잡러를 위한 Todo calendar
-- [🔗 Repository](https://github.com/HansolWorld/eazy_cal.git)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m6)
 - Member : 신디, 산, 솔
 
@@ -66,7 +65,6 @@
 
 #### Team 보스턴고사리 Boston Gosari(fern) 
 > Run up! It will be a masterpiece!
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MacC-Team-BostonGosari)
 - [👀 자세히 살펴보기](https://developeracademy.postech.ac.kr/project/m8)
 - Member : 우주, 다나, 헬리아, 타일러, 시즈, 하니, 오스틴
 
