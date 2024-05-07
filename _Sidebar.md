@@ -1,5 +1,5 @@
 # Cohort
-## Cohort 2024
+<h2><a href="https://github.com/DeveloperAcademy-POSTECH/.github/wiki/Cohort-2024">Cohort 2024</a></h2>
 <details>
 <summary>Challenge Repositories</summary>
 <ul>
@@ -13,7 +13,7 @@
 #### 📱 On App Store
 
 
-## Cohort 2023
+<h2><a href="https://github.com/DeveloperAcademy-POSTECH/.github/wiki/Cohort-2023">Cohort 2023</a></h2>
 #### 🏃 Challenge
 <details>
 <summary>Challenge Repositories</summary>
@@ -31,7 +31,7 @@
 #### 📱 On App Store
 [[3. 2023 Apps on the App Store]]
 
-## Cohort 2022
+<h2><a href="https://github.com/DeveloperAcademy-POSTECH/.github/wiki/Cohort-2022">Cohort 2022</a></h2>
 #### 🏃 Challenge
 <details>
 <summary>Challenge Repositories</summary>
