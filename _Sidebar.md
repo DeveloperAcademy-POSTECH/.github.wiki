@@ -3,7 +3,7 @@
 <details>
 <summary>Challenge Repositories</summary>
 <ul>
-
+  <li> [[2024 MiniChallenge 2]] </li>
 </ul>
 </details>
 
