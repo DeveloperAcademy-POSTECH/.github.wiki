@@ -77,5 +77,5 @@
 
 #### Team 16
 > 앱 설명
-- [🔗 Repository](https://github.com)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A16-A16Pro)
 - Member : 티나(Tina), 션(Sean), 미아(Mia), 잉티(IngT), 진토(Jinto), 나인(Nain)
