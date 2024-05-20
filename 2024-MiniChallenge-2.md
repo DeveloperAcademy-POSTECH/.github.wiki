@@ -6,22 +6,22 @@
 ## 🌞 Morning Session
 
 ### Group 1
-> Mentor : Nickname, Nickname
+> Mentor : Jason, Saya
 
 #### Team 1 
 > 앱 설명
 - [🔗 Repository](https://github.com)
-- Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
+- Member : 제인(Jane), 조스(Jaws), 제이미(Jamie), 소라(sora), 제니스(Zenith), 나기(Nagi)
 
 #### Team 2 
 > 앱 설명
 - [🔗 Repository](https://github.com)
-- Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
+- Member : 라움(Raum), 씨네필(Cinephile), 짜잔(Jjajan), 도도(DODO), 호세(José), 티모(Teemo)
 
 #### Team 3 
 > 앱 설명
 - [🔗 Repository](https://github.com)
-- Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
+- Member : 그루(Groo), 소이(Soy), 라일리(Riley), 파이리(Piri)
 
 ### Group 2
 > Mentor : [Young]([https://github.com/](https://github.com/seuljiku)unnnyong),  [Jiku](https://github.com/seuljiku), [MK](https://github.com/MK827)
@@ -63,17 +63,17 @@
 ## 🌝 Afternoon Session
 
 ### Group 1
-> Mentor : Nickname, Nickname
+> Mentor : Saya, Jason
 
 #### Team 1 
 > 앱 설명
-- [🔗 Repository](https://github.com)
-- Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A01-LittleHiker)
+- Member : 웬디(wendy), 벨(Bell), 노랑(norang), 유솔(Yusol), 료샤(Lyosha), 꾸기(Kkugy)
 
 #### Team 2 
 > 앱 설명
-- [🔗 Repository](https://github.com)
-- Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-TeamA02-JuTanGoji)
+- Member : 위니(Winnie), 큐(Q), 엘빈(Erwin), 신디(Sindy), 스쿼럴(squirrel), 에이치(H)
 
 ### Group 2
 > Mentor : [Young]([https://github.com/](https://github.com/seuljiku)unnnyong),  [Jiku](https://github.com/seuljiku), [MK](https://github.com/MK827)
