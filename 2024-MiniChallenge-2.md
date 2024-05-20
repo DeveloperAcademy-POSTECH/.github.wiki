@@ -56,7 +56,7 @@
 
 #### Team 18
 > 앱 설명
-- [🔗 Repository](https://github.com)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team18-DDooing)
 - Member : 나다(Nada), 조이(Joy), 싼(SSan), 하래(Harae), 도란(Doran), 페더(Feather)
 
 
