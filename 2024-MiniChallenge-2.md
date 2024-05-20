@@ -23,6 +23,24 @@
 - [🔗 Repository](https://github.com)
 - Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
 
+### Group 2
+> Mentor : [Young]([https://github.com/](https://github.com/seuljiku)unnnyong),  [Jiku](https://github.com/seuljiku), [MK](https://github.com/MK827)
+
+#### Team 4 | 이너피스 Inner peace
+> 공황증상이 와서 말을 못하는 환자가 불필요한 119 구조까지 가지 않고, 적절한 도움을 받을 수 있도록 현재 상태와 조치를 알려줄 수 있는 앱
+- [🔗 Repository](https://github.com)
+- Member : 바다(Bada), 데이지(Daisy), 레인(Rain), 브루클린(Brooklyn), 너구리(NoGreed), 레오(Leo)
+
+#### Team 5 | 맥킨토시 Macintosh
+> 세민씨가 영농일지를 쉽게 작성해서 본인의 농장 데이터를 축적하여 활용할 수 있는 앱.
+- [🔗 Repository](https://github.com)
+- Member : 예(Ye), 길래(Gilah), 그림(Greem), 빈치(Vinci), 고고(Gogo), 라벤더(Lavender)
+
+#### Team 6 | 왕눈이네 딸부자집
+> 우리 앱은 디지털 기기를 사용하며 한 자세를 오래 유지하는 브라운이 알림을 통해 자세를 바꾸고, 자신의 자세를 통계를 통해 인지하도록 도와주는 앱
+- [🔗 Repository](https://github.com)
+- Member : 미키(Micky), 벨라(Bella), 앤디(Andy), 이지(Easy), 래드(Rad), 해시(Hash)
+
 ### Group 6
 > Mentor : Lingo, Dora, Gyunni
 
@@ -57,10 +75,23 @@
 - [🔗 Repository](https://github.com)
 - Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
 
-#### Team 3 
-> 앱 설명
+### Group 2
+> Mentor : [Young]([https://github.com/](https://github.com/seuljiku)unnnyong),  [Jiku](https://github.com/seuljiku), [MK](https://github.com/MK827)
+
+#### Team 3 | 흑룡강 BlackDragonRiver
+> 일의 의욕을 높이려고 음악을 듣는 친구가 마음에 들지 않는 노래가 나왔을 때 단 한번의 모션을 통해 원하는 곡으로 교체해주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A3-BlackDragonRiver)
+- Member : 도라미(dorami), 모아나(Moana), 유디(Yu-D), 이젤(Ezel), 호랑(Horang), 사샤(Sasha)
+
+#### Team 4 | 하트비밀해라 HATVIMILHARA 
+> 글로 쓴 전통매듭 도안을 완성된 모습을 예상하기 쉽게 이미지 도안으로 보여주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A4-HATVIMILHARA)
+- Member : 헤이즐(Hazel), 하니(Hani), 트란(Tran), 비전(Vision), 밀루(Milou), 라프(Raf)
+
+#### Team 5 | for Root
+> 공동양육자들이 반려묘의 건강 정보를 쉽게 생성 및 공유하고, 긴급상황 시 의미있는 데이터로 활용하는 앱
 - [🔗 Repository](https://github.com)
-- Member : 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname), 닉네임(Nickname)
+- Member : 이븨(Evie), 폰(Pawn), 젤리(Jelly), 룰루(Lullu), 파인(Fine), 나우(Now)
 
 ### Group 6
 > Mentor : Lingo, Dora, Gyunni
