@@ -8,19 +8,19 @@
 ### Group 1
 > Mentor : Jason, Saya
 
-#### Team 1 
-> 앱 설명
-- [🔗 Repository](https://github.com)
+#### Team 1 | 프린세스 메이커
+> 예오니씨기 쉽고 빠르게 옷 수치를 비교하여 효율적으로 쇼핑할 수 있게 도와주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M1-PrincessMaker)
 - Member : 제인(Jane), 조스(Jaws), 제이미(Jamie), 소라(sora), 제니스(Zenith), 나기(Nagi)
 
-#### Team 2 
-> 앱 설명
-- [🔗 Repository](https://github.com)
+#### Team 2 | 펀쿨섹시
+> 모모카씨가 한국어에 대해 궁금한것을 즉각적으로 알려주는 채팅 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M2-FCS)
 - Member : 라움(Raum), 씨네필(Cinephile), 짜잔(Jjajan), 도도(DODO), 호세(José), 티모(Teemo)
 
-#### Team 3 
-> 앱 설명
-- [🔗 Repository](https://github.com)
+#### Team 3 | 필타스틱
+> 하은씨가 피임약을 규칙적으로 복용하고 자신이 먹는 약에 대한 정확한(부작용 및 성분) 인지를 도와주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M3-Pilltastic)
 - Member : 그루(Groo), 소이(Soy), 라일리(Riley), 파이리(Piri)
 
 ### Group 2
@@ -65,14 +65,14 @@
 ### Group 1
 > Mentor : Saya, Jason
 
-#### Team 1 
-> 앱 설명
+#### Team 1 | 산짐승들
+> 하산시 다리에 가해지는 충격량을 시각화하여 사용자에게 인지시키고, 보다 안전한 하산을 할 수 있게 도와주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A01-LittleHiker)
 - Member : 웬디(wendy), 벨(Bell), 노랑(norang), 유솔(Yusol), 료샤(Lyosha), 꾸기(Kkugy)
 
-#### Team 2 
-> 앱 설명
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-TeamA02-JuTanGoji)
+#### Team 2 | 엘빈과슈퍼밴드
+> 저탄고지 다이어트를 하는 주호씨의 요리과정을 간편하게 도와주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A02-ErwinAndSuperband)
 - Member : 위니(Winnie), 큐(Q), 엘빈(Erwin), 신디(Sindy), 스쿼럴(squirrel), 에이치(H)
 
 ### Group 2
