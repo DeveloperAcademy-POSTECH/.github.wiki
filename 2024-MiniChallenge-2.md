@@ -51,7 +51,7 @@
 
 #### Team 11
 > 친구와의 공부 사진 교류를 통해 지속적인 동기부여를 줘 자기주도학습을 가능하게 만드는 앱
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-Team11-DeDos)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M11-DeDos)
 - Member : 라무네(ramune), 푸딩(Pudding), 베로(Vero), 브릿(brit), 부(Boo), 라라(Rara)
 
 
