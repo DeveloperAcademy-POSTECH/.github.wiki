@@ -140,7 +140,7 @@
 
 #### Team 10
 > 미션을 통해 사용자가 릴스의 무한 루프를 탈출할 수 있는 동기를 만들어주는 앱
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team10-Boogie)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A10-Boogie)
 - Member : 찬(Chan), 스눅(Snooq), 디리니(Dirini), 구밥(Gubaab), 맥(Mac), 린(Rin)
 
 ### Group 5
