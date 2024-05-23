@@ -41,6 +41,24 @@
 - [🔗 Repository](https://github.com)
 - Member : 미키(Micky), 벨라(Bella), 앤디(Andy), 이지(Easy), 래드(Rad), 해시(Hash)
 
+### Group 5
+> Mentor : Gommin, Milli, Austin
+
+#### Team 13 
+> 공시생 친구가 점심 식사 시간과 메뉴를 기록하여 소화불량 패턴을 파악하고 건강한 식습관을 쌓도록 돕는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M13-HeyHoney.git)
+- Member : 앵지(AengZi), 시로(Shiro), 뉴준성(newJunsung), 레디(Ready), 제페토(geppetto)
+
+#### Team 14 
+> 사용자가 원하는 시간에 마지막 곡 재생이 끝나는 플레이리스트를 만들어 주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M14-SOONGEEZ)
+- Member : 루이(Louis), 카야(Kaya), 리버(Liver), 안나(Anna), 리니(Rinee), 키니(Keenie)
+
+#### Team 15 
+> 어머니 ‘김정미’께서 영화를 보신 후, 애플펜슬로 감상을 쉽게 기록하고 찾아볼 수 있는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A15-ILoveFather)
+- Member : 아서(Arthur), 트루디(Trudy), 폴(Paul), 나나(Nana), 샘(Sam), 루피(Luffy)
+
 ### Group 6
 > Mentor : Lingo, Dora, Gyunni
 
@@ -92,6 +110,25 @@
 > 공동양육자들이 반려묘의 건강 정보를 쉽게 생성 및 공유하고, 긴급상황 시 의미있는 데이터로 활용하는 앱
 - [🔗 Repository](https://github.com)
 - Member : 이븨(Evie), 폰(Pawn), 젤리(Jelly), 룰루(Lullu), 파인(Fine), 나우(Now)
+
+### Group 5
+> Mentor : Gommin, Milli, Austin
+
+#### Team 11 
+> 박효정 씨가 직관 경험을 입력하고 자신의 누적된 직관 승률을 수치로 확인함으로서 직관의 지속성과 재미를 더해주는 서비스
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A11-YANOLJA.git)
+- Member : 로셸(Rochelle), 브리(Brea), 에디(Eddie), 구름(Gureum), 보노(Bono), 고스트(Ghost)
+
+#### Team 12 
+> 언니인 이오에게 늘 시험 계획을 도움받았던 중학교 3학년 가현이가 이오 없이도 스스로 학습 계획을 짤 수 있도록 가이드 해줌으로써 학습메타인지를 높일 수 있는 앱입니다.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A12-Iruri)
+- Member : 이오(IO), 후투티(Hututi), 다다(Dada), 즈언하(jeueonha), 해피(Happy), 블리시(Blissey)
+
+#### Team 13 
+> 최승원님이 수집한 레고를 디지털화하여, 공간의 제약 없이 레고를 전시하고, 레고 수집 취미를 더욱 새롭게 즐길 수 있도록 도와주는 앱입니다.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A13-Eunhangdan_2)
+- Member : 김리(Gimli), 갱(Gang), 앤드류(Andrew), 마리(Mari), 민(Min), 마티(Marty)
+
 
 ### Group 6
 > Mentor : Lingo, Dora, Gyunni
