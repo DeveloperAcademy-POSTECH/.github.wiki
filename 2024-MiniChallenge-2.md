@@ -41,6 +41,20 @@
 - [🔗 Repository](https://github.com)
 - Member : 미키(Micky), 벨라(Bella), 앤디(Andy), 이지(Easy), 래드(Rad), 해시(Hash)
 
+### Group 4
+> Mentor: Sup, Judy, Yeni
+
+#### Team 10
+> 친구가 음주의 순간을 더 즐기고 회상할 수 있도록 기록을 도와주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M10-Sandwich)
+- Member : 조밀(Jomir), 프라이데이(Friday), 니니(Nini), 시몬스(Simmons), 루시아(Lucia), 한톨(Hantol)
+
+#### Team 11
+> 친구와의 공부 사진 교류를 통해 지속적인 동기부여를 줘 자기주도학습을 가능하게 만드는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-Team11-DeDos)
+- Member : 라무네(ramune), 푸딩(Pudding), 베로(Vero), 브릿(brit), 부(Boo), 라라(Rara)
+
+
 ### Group 5
 > Mentor : Gommin, Milli, Austin
 
@@ -110,6 +124,24 @@
 > 공동양육자들이 반려묘의 건강 정보를 쉽게 생성 및 공유하고, 긴급상황 시 의미있는 데이터로 활용하는 앱
 - [🔗 Repository](https://github.com)
 - Member : 이븨(Evie), 폰(Pawn), 젤리(Jelly), 룰루(Lullu), 파인(Fine), 나우(Now)
+
+### Group 4
+> Mentor : Sup, Judy, Yeni
+
+#### Team 8
+> 외국인 친구가 만 단위 이상의 금액이 오고가는 상황에서 Listening / reading translate 연습을 학습으로 이어지게 만들자
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A8-Chiljeonpalgi)
+- Member : 쎄미(Sammy), 웰디(WellD), 빈센트(Vincent), 세니(Senny), 쿠로(Kuro), 조니(Jonny), 카키(Khaki)
+
+#### Team 9
+> 낯간지러운 표현이 어색한 사용자에게 위젯과 챌린지를 이용해 낯간지러운 표현을 지속적으로 노출시켜 익숙해지게 하는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A9-FUP)
+- Member : 도리(Dory), 지지(jiji), 나무디(Namudi), 이안(Ian), 램프(Lamp), 수박(Soopark)
+
+#### Team 10
+> 미션을 통해 사용자가 릴스의 무한 루프를 탈출할 수 있는 동기를 만들어주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team10-Boogie)
+- Member : 찬(Chan), 스눅(Snooq), 디리니(Dirini), 구밥(Gubaab), 맥(Mac), 린(Rin)
 
 ### Group 5
 > Mentor : Gommin, Milli, Austin
