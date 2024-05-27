@@ -81,13 +81,13 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M16-DeulLangNalLang)
 - Member : 자운드(JJJJound), 혜디(Hedy), 해나(Hannah), 제라스(Xerath), 레모니(Lemony), 젠(Jen)
 
-#### Team 17
-> 앱 설명
+#### Team 17 | 코다리조림
+> 영양사님께서 식단표의 메뉴들과 식사 인원을 기록하여, 식수 인원을 예측하는데 인사이트를 제공하는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M17-Kodari)
 - Member : 준요(Junyo), 마스(Mars), 씨씨(Sisi), 페이커(Faker), 윈터(Winter)
 
-#### Team 18
-> 앱 설명
+#### Team 18 | 까까
+> 간단한 액션을 통해 장거리에 있는 연인에게 마음을 확실하게 전달할 수 있는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/MC2-Team18-DDooing)
 - Member : 나다(Nada), 조이(Joy), 싼(SSan), 하래(Harae), 도란(Doran), 페더(Feather)
 
@@ -170,8 +170,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A14-Halmooni)
 - Member : 무니(Mooni), 토피아(Topia), 타이니(Tynee), 루카스(Lucas), 파이(Pi), 구리스(Guryss), 세이디(Sadie)
 
-#### Team 15
-> 앱 설명
+#### Team 15 | 인슌린
+> 당뇨를 앓고 있는 친구가 외식을 할 때, 안전한 혈당 관리를 돕는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
 - Member : 디케이(DK), 보니(Bonnie), 제리(Jerrie), 슌(Shuwn), 루시드(Lucid), 이블린(Evelyn)
 
