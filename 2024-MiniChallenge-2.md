@@ -41,6 +41,24 @@
 - [🔗 Repository](https://github.com)
 - Member : 미키(Micky), 벨라(Bella), 앤디(Andy), 이지(Easy), 래드(Rad), 해시(Hash)
 
+### Group 3
+> Mentor: Leeo, Rinda
+
+#### Team 7 | 
+> 솜사탕 사업가 조환의 새로운 시도들을 지속할 수 있도록 돕는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-Team7-DownToEarth)
+- Member : 쿠미(Kumi), 준재(Zunzae), 스카일라(Skylar), 온브(Onve), 헤일(Hale), 테오(TEO)
+
+#### Team 8 | 
+> 대학원생의 연구 자료를 더욱 효과적으로 관리하고, 논문 작성을 돕는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M08-LabDuck)
+- Member : 스파크(Spark), 피카(Pika), 모수(Mosu), 헤라(Hera), 타냐(Tanya)
+
+#### Team 9 | 
+> 아버지에게 아들의 소중한 추억을 더 가까이에서 느낄 수 있도록 도와주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M09-PoHyoja)
+- Member : 라뮤(Lamyu), 에이스(Ace), 뉴런(Neuron), 마일스(Miles), 원(Won), 모닝(Morning)
+
 ### Group 4
 > Mentor: Sup, Judy, Yeni
 
