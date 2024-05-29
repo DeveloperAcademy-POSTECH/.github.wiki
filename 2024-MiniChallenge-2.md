@@ -143,6 +143,20 @@
 - [🔗 Repository](https://github.com)
 - Member : 이븨(Evie), 폰(Pawn), 젤리(Jelly), 룰루(Lullu), 파인(Fine), 나우(Now)
 
+### Group 3
+> Mentor : Leeo, Rinda
+
+#### Team 6
+> 가용 시간을 한 눈에 파악하고 남은 가용 시간에 대해 인지하여 하루의 시간을 효율적으로 활용할 수 있게 해주는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A06-ZeroSugar)
+- Member : 제이드(Jade), 단비(Danbi), 이수(Leesu), 테리(Terry), 제로(Zero), 몽피(Monfi)
+
+#### Team 7
+> 요리조리는 음성 녹음을 활용해 새로운 요리 개발 과정을 조리 있게 기록하고, 레시피로 저장할 수 있는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A07-BirdEngine)
+- Member : 빈(Bean), 필갱이(Pilgaaang), 진(Jin), 제이(J), 펑키(Funky), 제이비(JB)
+
+
 ### Group 4
 > Mentor : Sup, Judy, Yeni
 
