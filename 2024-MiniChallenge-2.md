@@ -95,7 +95,7 @@
 > Mentor : Lingo, Dora, Gyunni
 
 #### Team 16 
-> 앱 설명
+> 들이와 산이가 자랑하기와 상장 수여하기로 형이 자신의 말을 잘 듣고 있다는 것을 재밌게 느낄 수 있는 앱입니다.
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-M16-DeulLangNalLang)
 - Member : 자운드(JJJJound), 혜디(Hedy), 해나(Hannah), 제라스(Xerath), 레모니(Lemony), 젠(Jen)
 
@@ -198,16 +198,16 @@
 > Mentor : Lingo, Dora, Gyunni
 
 #### Team 14
-> 앱 설명
+> 할머니가 주신 용돈에 대한 감사함을 편지로 보내어 할머니의 하루를 더욱 행복하게 할 수 있도록 하는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A14-Halmooni)
 - Member : 무니(Mooni), 토피아(Topia), 타이니(Tynee), 루카스(Lucas), 파이(Pi), 구리스(Guryss), 세이디(Sadie)
 
 #### Team 15 | 인슌린
 > 당뇨를 앓고 있는 친구가 외식을 할 때, 안전한 혈당 관리를 돕는 앱
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A15-Inshuwnlin)
 - Member : 디케이(DK), 보니(Bonnie), 제리(Jerrie), 슌(Shuwn), 루시드(Lucid), 이블린(Evelyn)
 
 #### Team 16
-> 앱 설명
+> 칭찬을 통해 아이가 등원 준비를 스스로 할 수 있도록 도와주어 습관을 형성해 주는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC2-A16-A16Pro)
 - Member : 티나(Tina), 션(Sean), 미아(Mia), 잉티(IngT), 진토(Jinto), 나인(Nain)
