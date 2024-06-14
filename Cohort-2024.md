@@ -2,4 +2,5 @@
 
 #### 1. Challenge
 [[2024 MiniChallenge 2]]
+[[2024 NanoChallenge 2]]
 
