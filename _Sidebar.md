@@ -4,10 +4,9 @@
 <summary>Challenge Repositories</summary>
 <ul>
   <li> [[2024 MiniChallenge 2]] </li>
+  <li> [[2024 NanoChallenge 2]] </li>
 </ul>
 </details>
-
-#### 🏅 2023 WWDC Student Challenge
 
 
 #### 📱 On App Store
