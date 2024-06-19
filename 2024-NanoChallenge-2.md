@@ -9,18 +9,21 @@
 
 #### Pair 1 | (토픽명)
 > 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(NickName), 닉네임(NickName)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
 
 #### Pair 2 | (토픽명)
 > 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(NickName), 닉네임(NickName)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
 
 #### Pair 3 | (토픽명)
 > 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(NickName), 닉네임(NickName)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
 
 ## 🌝 Afternoon Session
 
@@ -28,15 +31,18 @@
 
 #### Pair 1 | (토픽명)
 > 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(NickName), 닉네임(NickName)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
 
 #### Pair 2 | (토픽명)
 > 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(NickName), 닉네임(NickName)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
 
 #### Pair 3 | (토픽명)
 > 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(NickName), 닉네임(NickName)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
