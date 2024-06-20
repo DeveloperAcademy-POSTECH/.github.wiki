@@ -34,7 +34,7 @@
 - Member : 시로(Shiro), 온브(Onve)
 
 #### Pair 28 | Music
-> 랜덤 음악 1초 듣고 맞추기
+> "랜덤 음악 1초 듣고 맞추기"
 - MusicKit, MediaPlayer
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M28-Music)
 - Member : 도란(Doran), 시네필(Cinephile)
