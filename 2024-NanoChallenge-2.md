@@ -34,7 +34,7 @@
 - Member : 시로(Shiro), 온브(Onve)
 
 #### Pair 28 | Music
-> 사용자가 특정 연도의 "K-Pop Hits" 플레이리스트를 선택하고, 해당 플레이리스트의 노래를 무작위로 재생하는 기능을 제공합니다. 또한, 특정 시간을 설정하여 노래를 재생하고 자동으로 일시정지하는 기능도 포함됩니다.
+> "음악 1초듣고 맞추기 퀴즈"를 하고 싶은 사람이 지인들과 재밌는 시간을 보내고 싶을 때 특정 연도의 플레이 리스트를 선택해서 해당 플레이리스트의 트랙 중 하나를 랜덤으로 재생해서 제목을 맞추는 경험을 제공합니다.
 - MusicKit, MediaPlayer
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M28-Music)
 - Member : 도란(Doran), 시네필(Cinephile)
