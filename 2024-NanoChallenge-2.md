@@ -39,6 +39,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M28-Music)
 - Member : 도란(Doran), 시네필(Cinephile)
 
+### Mentor : 주디
+
 #### Pair 40 | Siri
 > 아이를 안고 수유할 때, 간단한 음성 명령으로 수유 정보를 기록하자!
 - SiriKit
@@ -93,6 +95,8 @@
 - AVKit, ARKit(EyeTracking)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A30-Video)
 - Member : 스눅(SNOOQ)
+
+### Mentor : 주디
 
 #### Pair 42 | Core Image
 > 음식 사진을 재미있게 편집하자!
