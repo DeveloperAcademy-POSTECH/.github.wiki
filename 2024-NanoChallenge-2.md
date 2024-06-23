@@ -25,6 +25,30 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
 - Member : 닉네임(Nickname), 닉네임(Nickname)
 
+### Mentor : 오스틴
+
+#### Pair 20 | ScreenTime
+> 앱 사용 시간을 제한함으로써 업무에 대한 집중을 도와주는 뽀모도로 타이머를 만들어보자!
+- DeviceActivity, Managed Settings, FamilyControls
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M20-ScreenTime.git)
+- Member : 테오(TEO), 앵지(Aengzi)
+
+#### Pair 21 | ScreenTime
+> 특정 앱의 사용시간을 스스로 관리할 수 있게 해주자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M21-ScreenTime)
+- Member : 하래(Harw), 리버(Liver)
+
+#### Pair 22 | Core Haptics
+> 진동으로 목표물을 찾는 게임을 만들자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M22-CoreHaptics)
+- Member : 준요(Junyou), 모닝(Morning)
+
+#### Pair 23 | Core Haptics
+> CoreHaptics 기술을 이용하여 심심할 때 진동을 마음대로 조절하며 가지고 놀 수 있게 하는 앱
+- SharePlay
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M23-CoreHaptics)
+- Member : 이지(Easy), 뉴준성(newJunsung)
+
 ### Mentor : 규니
 
 #### Pair 27 | Music
@@ -75,6 +99,33 @@
 - (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
 - Member : 닉네임(Nickname), 닉네임(Nickname)
+
+### Mentor : 오스틴
+
+#### Pair 21 | Machine Learning
+> 사용자의 목소리를 분석하여 성격유형 테스트를 해주자
+- CreateML, CoreML
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M20-ScreenTime.git)
+- Member : 쿠로(Kuro), 엘빈(Erwin)
+
+#### Pair 22 | Machine Learning
+> 샤샤와 디리니의 얼굴 이미지를 학습한 모델이 누구와 더 닮았는지 판별해줘서 샤샤를 닮은 샤샤팀과, 디리니를 닮은 디리니팀으로 새로운 팀빌딩 방식을 제안하고자 합니다.
+- CreateML, CoreML
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A22-MachineLearning)
+- Member : 사샤(Sasha), 디리니(dirini)
+
+#### Pair 23 | Machine Learning
+> 간단한 내기나 술자리에서 주어진 랜덤 감정을 연기하면 모델이 표정을 분석해주고, 감정을 잘 연기한 순위를 매겨 꼴찌를 정할 수 있는 게임을 만들어보자!
+- CoreMLTools, PyTorch
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A23-MachineLearning)
+- Member : 미아(Mia), 신디(Sindy)
+
+#### Pair 24 | SpriteKit
+> SpriteKit의 중력기능을 활용한 다이어트 킬링타임 게임 앱
+> 
+> 이세계와는 다른.. 거꾸로 세계인 와구마구 왕국에서는 우리가 흔히 먹는 다이어트 식품인 양배추, 계란, 아보카도와 같은 음식이 살찌는 음식이라고‼️
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A24-SpriteKit)
+- Member : 하니(Hani), 티나(Tina)
 
 ### Mentor : 규니
 
