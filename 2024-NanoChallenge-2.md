@@ -49,6 +49,26 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M23-CoreHaptics)
 - Member : 이지(Easy), 뉴준성(newJunsung)
 
+### Mentor : 밀리
+
+#### Pair 24 | AVFoundation
+> 공연장에서 찍은 Live Photo들을 하나의 영상으로 만들자
+- AVFoundation(AVPlayerLooper,AVAssetImageGenerator)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M24-AVFoundation)
+- Member : 그림(Greem), 제라스(Xerath)
+
+#### Pair 25 | AVFoundation
+> 춤 연습 할 때, 내가 원하는 시간대로 버튼 한 번에 바로 가자!
+- AVFoundation
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M25-AVFoundation)
+- Member : 원(Won)
+
+#### Pair 26 | SpriteKit
+> 러너들이 가볍게 즐길 수 있도록 Apple developer Academy를 배경으로 한 점핑 게임을 만들자!
+- SpriteKit, 
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M26-SpriteKit)
+- Member : 루피(Luffy), 라라(Rara)
+
 ### Mentor : 규니
 
 #### Pair 27 | Music
@@ -126,6 +146,20 @@
 > 이세계와는 다른.. 거꾸로 세계인 와구마구 왕국에서는 우리가 흔히 먹는 다이어트 식품인 양배추, 계란, 아보카도와 같은 음식이 살찌는 음식이라고‼️
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A24-SpriteKit)
 - Member : 하니(Hani), 티나(Tina)
+
+### Mentor : 밀리
+
+#### Pair 25 | Sensitive Content Analysis 
+>  ❗️헬스장 인증샷을 찍을 때 남의 나체가 나오지 않게 방지해주자❗️
+- Sensitive Content Analysis 
+- [🔗 Repository]()
+- Member : 제이(J), 고스트(Ghost)
+
+#### Pair 26 | PencilKit
+> 유아기 아이들에게 재미있는 글쓰기, 그림그리기 경험을 제공하자!
+- PencilKit, UIKit, Photos, AVFoundation
+- [🔗 Repository]()
+- Member : 타이니(Tynee), 젤리(Jelly)
 
 ### Mentor : 규니
 
