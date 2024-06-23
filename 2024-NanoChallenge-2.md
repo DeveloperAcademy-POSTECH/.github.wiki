@@ -74,7 +74,7 @@
 #### Pair 27 | Music
 > 플레이리스트의 곡을 장르나 제작년도로 필터링해 상황에 맞는 플레이리스트를 생성
 - MusicKit, MPMediaPlaylist, Apple Music API
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M27-MusicKit)
 - Member : 시로(Shiro), 온브(Onve)
 
 #### Pair 28 | Music
