@@ -160,7 +160,7 @@
 
 #### Pair 38 | (SensitiveContentAnalysis)
 > 익명으로 온 민감한 사진을 필터링해주자!
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M38-SensitiveContentAnalysis)
 - Member : 예, 젠
 
 #### Pair 39 | (Wallet)
