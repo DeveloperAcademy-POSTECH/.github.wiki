@@ -337,3 +337,16 @@
 - Core Bluetooth
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A43-CoreBluetooth)
 - Member : 필갱(Pilgaaang), 루시드(Lucid)
+
+#### Pair 49 | Wallet
+> 챌린지 티켓을 월렛에 보관할 수 있는 경험을 통해 챌린지에 몰두할 수 있는 환경을 만들어주자
+- PassKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A49-Wallet)
+- Member : 벨(Bell), 보니(Bonnie)
+
+
+#### Pair 48 | SharePlay
+> SharePlay를 활용한 실시간 수학 문제 풀이 공유 캔버스
+- PencilKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A48-SharePlay)
+- Member: 민(Min), 유솔(Yusol)
