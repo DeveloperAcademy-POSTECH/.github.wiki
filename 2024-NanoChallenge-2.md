@@ -155,7 +155,7 @@
 #### Pair 37 | (HealthKit)
 > 수면 데이터를 기반으로 보강해야 할 수면시간을 계산하여 낮잠 시간을 알려주자!
 - Notification
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M37-HealthKit)
 - Member : 벨라, 레인
 
 #### Pair 38 | (SensitiveContentAnalysis)
