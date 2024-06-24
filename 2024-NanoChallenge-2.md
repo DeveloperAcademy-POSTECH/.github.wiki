@@ -303,7 +303,7 @@
 #### Pair 38 | AVFoundation
 > 추억을 짧은 영상으로 남기고 손쉽게 넘겨보자!
 - AVKit
-- [🔗 Repository]()
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A24-AVFoundation)
 - Member : 앤드류, 위니
 
 #### Pair 39 | Machine Learning
