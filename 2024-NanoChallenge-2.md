@@ -25,6 +25,26 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
 - Member : 닉네임(Nickname), 닉네임(Nickname)
 
+### Mentor : 섭
+
+#### Pair 1 | Core Spotlight
+> Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 브릿, 자운드
+
+#### Pair 2 | Notification
+> 적절한 알림을 주어 학생은 일정한 시간에 일기를 작성하고, 선생님은 학생이 제출한 일기를 확인하게 하자
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 그루, 에이스
+
+#### Pair 3 | Notification
+> 물리적으로 C5에 도착하면 체킹하세요라는 알림이 뜬다.
+- Swift Data
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 레디, 뉴런
+
 ### Mentor : 오스틴
 
 #### Pair 20 | ScreenTime
@@ -97,25 +117,15 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M41-HomeKit)
 - Member : 트루디(Trudy), 해나(Hannah)
 
-### Mentor : 섭
+### Mentor : 링고
 
-#### Pair 1 | Core Spotlight
-> Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 브릿, 자운드
+#### Pair 46 | HomeKit
+> 주문을 외쳐 조명을 제어해보자!
+- HomeKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M46-HomeKit)
+- Member : 시시(Sisi), 페이커(Faker)
 
-#### Pair 2 | Notification
-> 적절한 알림을 주어 학생은 일정한 시간에 일기를 작성하고, 선생님은 학생이 제출한 일기를 확인하게 하자
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 그루, 에이스
 
-#### Pair 3 | Notification
-> 물리적으로 C5에 도착하면 체킹하세요라는 알림이 뜬다.
-- Swift Data
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 레디, 뉴런
 
 ## 🌝 Afternoon Session
 
