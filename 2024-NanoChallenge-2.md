@@ -166,7 +166,7 @@
 #### Pair 39 | (Wallet)
 > Business Card를 만들어 Wallet에 추가해보자!
 - PassKit
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M39-Wallet)
 - Member : 싼, 바다
 
 ### Mentor : 주디
