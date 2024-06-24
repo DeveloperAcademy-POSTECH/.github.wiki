@@ -103,6 +103,49 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M28-Music)
 - Member : 도란(Doran), 시네필(Cinephile)
 
+### Mentor : 멘토 이름
+
+#### Pair 1 | (토픽명)
+> 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
+
+#### Pair 2 | (토픽명)
+> 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
+
+#### Pair 3 | (토픽명)
+> 유즈케이스 설명
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 닉네임(Nickname), 닉네임(Nickname)
+
+### Mentor : MK
+
+#### Pair 32 | Research & Care
+> 공황장애 환자의 셀프케어 및 의사에게 정보를 전달하는데 도움이 되는 서비스를 만들어 보자
+- [🔗 Repository]()
+- Member : 너구리, 레오
+
+#### Pair 33 | Photo Editing
+> 하루 한 번 하늘보기 챌린지를 Photo Editing을 통해 기록하자
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M33-Photo-Editing)
+- Member : 베로, 제니스
+
+#### Pair 34 | HealthKit
+> 개인의 운동목적에 따라 효과적인 심박수를 유지해주자
+- [🔗 Repository]()
+- Member : 나나, 루시아, 빈치
+
+#### Pair 35 | HealthKit
+> 최근 활동량을 보여주며 목표 활동량을 채우도록 독려한다
+- [🔗 Repository]()
+- Member : 프라이데이, 앤디
+
+
 ### Mentor : 주디
 
 #### Pair 40 | Siri
@@ -209,6 +252,28 @@
 - AVKit, ARKit(EyeTracking)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A30-Video)
 - Member : 스눅(SNOOQ)
+
+### Mentor : MK
+
+#### Pair 34 | Roomplan
+> 원하는 가구를 발견했다면?! 방 크기 고민으로 살지 말지 고민 하지 말자!
+- [🔗 Repository]()
+- Member : 룰루, 스쿼럴
+
+#### Pair 35 | Roomplan
+> 혼자 있는 방이 무서울 때 귀신을 퇴치해 심리적 안정감을 되찾자!
+- [🔗 Repository]()
+- Member : 빈, 구밥
+
+#### Pair 36 | Roomplan
+> 방에 물건을 어디 뒀는지 잊어버리는 사람을 도와주자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A36-Roomplan)
+- Member : DK, 밀루
+
+#### Pair 37 | Multipeer Connectivity
+> 친구와 약속시간을 쉽게 정하고 공유해보자
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A37-Multipeer_Connectivity)
+- Member : 찬, 세이디
 
 ### Mentor : 주디
 
