@@ -298,6 +298,32 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A37-Multipeer_Connectivity)
 - Member : 찬(Chan), 세이디(Sadie)
 
+### Mentor : 지쿠
+
+#### Pair 38 | AVFoundation
+> 추억을 짧은 영상으로 남기고 손쉽게 넘겨보자!
+- AVKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 앤드류, 위니
+
+#### Pair 39 | Machine Learning
+> 녹음파일을 요약된 텍스트로 변환하여 회의록 작성에 도움을 주자
+- AVFoundation
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 에디, 빈센트
+
+#### Pair 40 | Machine Learning
+> 현금 사용으로 가계 내역 기록 과정이 귀찮은 일본인들이 쉽게 내역을 기록할 수 있게 해주자!
+- WidgetKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 조니, 테리
+
+#### Pair 41 | Notification
+> Custom Push Notification을 제공하는 타이머
+- DynamicIsland, Push-Notification
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 펑키, 램프
+
 ### Mentor : 주디
 
 #### Pair 42 | Core Image
