@@ -127,47 +127,23 @@
 
 #### Pair 32 | Research & Care
 > 공황장애 환자의 셀프케어 및 의사에게 정보를 전달하는데 도움이 되는 서비스를 만들어 보자
-- [🔗 Repository]()
-- Member : 너구리, 레오
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M32-Research_Care)
+- Member : 너구리(NoGreed), 레오(Leo)
 
 #### Pair 33 | Photo Editing
 > 하루 한 번 하늘보기 챌린지를 Photo Editing을 통해 기록하자
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M33-Photo-Editing)
-- Member : 베로, 제니스
+- Member : 베로(Vero), 제니스(Zenith)
 
 #### Pair 34 | HealthKit
 > 개인의 운동목적에 따라 효과적인 심박수를 유지해주자
-- [🔗 Repository]()
-- Member : 나나, 루시아, 빈치
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M34-HealthKit)
+- Member : 나나(Nana), 루시아(Lucia), 빈치(Vinci)
 
 #### Pair 35 | HealthKit
 > 최근 활동량을 보여주며 목표 활동량을 채우도록 독려한다
-- [🔗 Repository]()
-- Member : 프라이데이, 앤디
-
-### Mentor : 지쿠
-
-#### Pair 36 | (HealthKit)
-> 카페인의 기록을 간편하게 해주어 과다 섭취의 위험을 알리자!
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 시몬스
-
-#### Pair 37 | (HealthKit)
-> 수면 데이터를 기반으로 보강해야 할 수면시간을 계산하여 낮잠 시간을 알려주자!
-- Notification
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 벨라, 레인
-
-#### Pair 38 | (SensitiveContentAnalysis)
-> 익명으로 온 민감한 사진을 필터링해주자!
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 예, 젠
-
-#### Pair 39 | (Wallet)
-> Business Card를 만들어 Wallet에 추가해보자!
-- PassKit
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 싼, 바다
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M35-HealthKit)
+- Member : 프라이데이(Friday), 앤디(Andy)
 
 ### Mentor : 주디
 
@@ -281,48 +257,22 @@
 #### Pair 34 | Roomplan
 > 원하는 가구를 발견했다면?! 방 크기 고민으로 살지 말지 고민 하지 말자!
 - [🔗 Repository]()
-- Member : 룰루, 스쿼럴
+- Member : 룰루(Lullu), 스쿼럴(Squirrel)
 
 #### Pair 35 | Roomplan
 > 혼자 있는 방이 무서울 때 귀신을 퇴치해 심리적 안정감을 되찾자!
 - [🔗 Repository]()
-- Member : 빈, 구밥
+- Member : 빈(Bean), 구밥(Gubaab)
 
 #### Pair 36 | Roomplan
 > 방에 물건을 어디 뒀는지 잊어버리는 사람을 도와주자!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A36-Roomplan)
-- Member : DK, 밀루
+- Member : 디케이(DK), 밀루(Milou)
 
 #### Pair 37 | Multipeer Connectivity
 > 친구와 약속시간을 쉽게 정하고 공유해보자
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A37-Multipeer_Connectivity)
-- Member : 찬, 세이디
-
-### Mentor : 지쿠
-
-#### Pair 38 | AVFoundation
-> 추억을 짧은 영상으로 남기고 손쉽게 넘겨보자!
-- AVKit
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 앤드류, 위니
-
-#### Pair 39 | Machine Learning
-> 녹음파일을 요약된 텍스트로 변환하여 회의록 작성에 도움을 주자
-- AVFoundation
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 에디, 빈센트
-
-#### Pair 40 | Machine Learning
-> 현금 사용으로 가계 내역 기록 과정이 귀찮은 일본인들이 쉽게 내역을 기록할 수 있게 해주자!
-- WidgetKit
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 조니, 테리
-
-#### Pair 41 | Notification
-> Custom Push Notification을 제공하는 타이머
-- DynamicIsland, Push-Notification
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 펑키, 램프
+- Member : 찬(Chan), 세이디(Sadie)
 
 ### Mentor : 주디
 
