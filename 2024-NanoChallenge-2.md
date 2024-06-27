@@ -25,26 +25,6 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
 - Member : 닉네임(Nickname), 닉네임(Nickname)
 
-### Mentor : 섭
-
-#### Pair 1 | Core Spotlight
-> Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 브릿, 자운드
-
-#### Pair 2 | Notification
-> 적절한 알림을 주어 학생은 일정한 시간에 일기를 작성하고, 선생님은 학생이 제출한 일기를 확인하게 하자
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 그루, 에이스
-
-#### Pair 3 | Notification
-> 물리적으로 C5에 도착하면 체킹하세요라는 알림이 뜬다.
-- Swift Data
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 레디, 뉴런
-
 ### Mentor : 오스틴
 
 #### Pair 20 | ScreenTime
@@ -150,24 +130,24 @@
 #### Pair 36 | (HealthKit)
 > 카페인의 기록을 간편하게 해주어 과다 섭취의 위험을 알리자!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M36-HealthKit)
-- Member : 시몬스
+- Member : 시몬스(Simmons)
 
 #### Pair 37 | (HealthKit)
 > 수면 데이터를 기반으로 보강해야 할 수면시간을 계산하여 낮잠 시간을 알려주자!
 - Notification
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M37-HealthKit)
-- Member : 벨라, 레인
+- Member : 벨라(Bella), 레인(Rain)
 
 #### Pair 38 | (SensitiveContentAnalysis)
 > 익명으로 온 민감한 사진을 필터링해주자!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M38-SensitiveContentAnalysis)
-- Member : 예, 젠
+- Member : 예(Ye), 젠(Jen)
 
 #### Pair 39 | (Wallet)
 > Business Card를 만들어 Wallet에 추가해보자!
 - PassKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M39-Wallet)
-- Member : 싼, 바다
+- Member : 싼(SSan), 바다(BADA)
 
 ### Mentor : 주디
 
@@ -182,6 +162,26 @@
 - HomeKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M41-HomeKit)
 - Member : 트루디(Trudy), 해나(Hannah)
+
+### Mentor : 섭
+
+#### Pair 42 | Core Spotlight
+> Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 브릿(Brit), 자운드(JJJJound)
+
+#### Pair 44 | Notification
+> 적절한 알림을 주어 학생은 일정한 시간에 일기를 작성하고, 선생님은 학생이 제출한 일기를 확인하게 하자
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 그루(Groo), 에이스(Ace)
+
+#### Pair 45 | Notification
+> 물리적으로 C5에 도착하면 체킹하세요라는 알림이 뜬다.
+- Swift Data
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- Member : 레디(Ready), 뉴런(Neuron)
 
 ### Mentor : 링고
 
@@ -304,25 +304,25 @@
 > 추억을 짧은 영상으로 남기고 손쉽게 넘겨보자!
 - AVKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A24-AVFoundation)
-- Member : 앤드류, 위니
+- Member : 앤드류(Andrew), 위니(Winnie)
 
 #### Pair 39 | Machine Learning
 > 녹음파일을 요약된 텍스트로 변환하여 회의록 작성에 도움을 주자
 - AVFoundation
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A39-MachineLearning)
-- Member : 에디, 빈센트
+- Member : 에디(Eddie), 빈센트(Vincent)
 
 #### Pair 40 | Machine Learning
 > 현금 사용으로 가계 내역 기록 과정이 귀찮은 일본인들이 쉽게 내역을 기록할 수 있게 해주자!
 - WidgetKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A40-MachineLearning)
-- Member : 조니, 테리
+- Member : 조니(Jonny), 테리(Terry)
 
 #### Pair 41 | Notification
 > Custom Push Notification을 제공하는 타이머
 - DynamicIsland, Push-Notification
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A41-Notification)
-- Member : 펑키, 램프
+- Member : 펑키(Funky), 램프(Lamp)
 
 ### Mentor : 주디
 
