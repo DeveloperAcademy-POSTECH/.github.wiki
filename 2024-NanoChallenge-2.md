@@ -265,7 +265,7 @@
 
 #### Pair 35 | Roomplan
 > 혼자 있는 방이 무서울 때 귀신을 퇴치해 심리적 안정감을 되찾자!
-- [🔗 Repository]()
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A35-Roomplan)
 - Member : 빈(Bean), 구밥(Gubaab)
 
 #### Pair 36 | Roomplan
