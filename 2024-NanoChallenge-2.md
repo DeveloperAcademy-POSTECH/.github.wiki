@@ -280,7 +280,7 @@
 
 #### Pair 34 | Roomplan
 > 원하는 가구를 발견했다면?! 방 크기 고민으로 살지 말지 고민 하지 말자!
-- [🔗 Repository]()
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-RoomPlan_Team34)
 - Member : 룰루(Lullu), 스쿼럴(Squirrel)
 
 #### Pair 35 | Roomplan
