@@ -69,8 +69,8 @@
 - Member : 라무네(Ramune), 라벤더(Lavender)
 
 #### Pair 15 | RoomPlan
-> 
-- [🔗 Repository]
+> RoomPlan과 Maps를 활용하여 생생하게 공간을 기록하고 공유할 수 있는 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M15-RoomPlan)
 - Member : 티모(Teemo), 라움(Raum)
 
 
