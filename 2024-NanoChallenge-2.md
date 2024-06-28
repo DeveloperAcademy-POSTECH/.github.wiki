@@ -19,7 +19,7 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M2-WidgetKit)
 - Member : Sora, Soy
 
-#### Pair 3 | (토픽명)
+#### Pair 3 | WidgetKit
 > 자신이 커스텀한 캐릭터와 마이룸을 위젯에서 보여주자!
 - Dynamic Island, StandBy Mode, Lock Screen
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M3-Widgets)
