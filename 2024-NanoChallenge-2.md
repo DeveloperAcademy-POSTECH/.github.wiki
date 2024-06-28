@@ -230,8 +230,8 @@
 - Member : 노랑(Norang), 맥(Mac)
 
 #### Pair 14 | WeatherKit
-> 
-- [🔗 Repository]
+> 일정을 잡을 때 날씨를 고려하기 편리하게 해주는 캘린더
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A14-WeatherKit)
 - Member : 폰(Pawn), 구름(Gureum)
 
 #### Pair 15 | WeatherKit
@@ -240,8 +240,8 @@
 - Member : 후투티(Hututi), 단비(danbi)
 
 #### Pair 16 | SceneKit
-> 
-- [🔗 Repository]
+> ARKit, SceneKit을 활용한 근현대 역사적 인물 교육 프로그램
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A16-SceneKit)
 - Member : 갱(Gang), 마티(Marty)
 
 ### Mentor : 오스틴
