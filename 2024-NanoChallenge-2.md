@@ -25,6 +25,29 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M3-Widgets)
 - Member : 조이(Joy), 헤디(Hedy)
 
+### Mentor : 린다
+
+#### Pair 12 | In-App Purchase
+> 나다와 한톨의 쿠폰북을 통해 소모성 아이템을 판매하자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M12-In-App-Purchase)
+- Member : 나다(Nada), 한톨(Hantol)
+
+#### Pair 13 | In-App Purchase
+> 
+- [🔗 Repository]
+- Member : 브루클린(Brooklyn), 페더(Feather)
+
+#### Pair 14 | RoomPlan
+> 
+- [🔗 Repository]
+- Member : 라무네(Ramune), 라벤더(Lavender)
+
+#### Pair 15 | RoomPlan
+> 
+- [🔗 Repository]
+- Member : 티모(Teemo), 라움(Raum)
+
+
 ### Mentor : 오스틴
 
 #### Pair 20 | ScreenTime
@@ -191,6 +214,29 @@
 > 매일 아침 간편하게 시리로 긍정확언을 브리핑 받자!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A3-Siri)
 - Member : 세미(Sammy), 라프(Raf)
+
+
+### Mentor : 린다
+
+#### Pair 13 | Photo Editing
+> 
+- [🔗 Repository]
+- Member : 노랑(Norang), 맥(Mac)
+
+#### Pair 14 | WeatherKit
+> 
+- [🔗 Repository]
+- Member : 폰(Pawn), 구름(Gureum)
+
+#### Pair 15 | WeatherKit
+> 
+- [🔗 Repository]
+- Member : 후투티(Hututi), 단비(danbi)
+
+#### Pair 16 | SceneKit
+> 
+- [🔗 Repository]
+- Member : 갱(Gang), 마티(Marty)
 
 ### Mentor : 오스틴
 
