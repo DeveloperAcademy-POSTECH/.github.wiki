@@ -54,23 +54,23 @@
 ### Mentor : 리이오
 
 #### Pair 8 | SharePlay
-> 
-- [🔗 Repository]()
+> Hit the Spot! 약속 오는 친구 위치 찾기 솔루션
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M8-SharePlay)
 - Member : 라뮤(Lamyu), 길래(Gilah)
 
 #### Pair 9 | WeatherKit
-> 
-- [🔗 Repository]()
+> 애플 아카데미 NC2 WeatherKit Pair 9 우드패커팀 레포지토리
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M9-WeatherKit)
 - Member : 샘(Sam), 제패토(Geppetto)
 
 #### Pair 10 | WeatherKit
-> 카야와 푸딩의 
+> 카야와 푸딩의 해를 피하는 방법 ☀️ 
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M10-WeatherKit)
 - Member : 카야(Kaya), 푸딩(pudding)
 
 #### Pair 11 | WeatherKit
-> 
-- [🔗 Repository]()
+> 해시와 제이미의 날씨 앱
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M11-WeatherKit)
 - Member : 제이미(Jamie), 해시(Hash)
 
 ### Mentor : 린다
