@@ -315,7 +315,6 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A4-Siri)
 - Member : 꾸기(Kkugy), 이수(Leesu)
 
-
 ### Mentor : 사야
 
 #### Pair 5 | ARKit
@@ -363,6 +362,28 @@
 > ARKit, SceneKit을 활용한 근현대 역사적 인물 교육 프로그램
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A16-SceneKit)
 - Member : 갱(Gang), 마티(Marty)
+
+### Mentor : 곰민
+
+#### Pair 17 | Widgets
+> 걸음수 목표 달성에 따라 사과가 자라나는 위젯!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A17-Widget)
+- Member : 다다(Dada), 웬디(Wendy)
+
+#### Pair 18 | Widgets
+> 월식 진행상황을 잠금화면에서 실시간으로 보여주자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A18-Widgets)
+- Member : 파인(Fine), 헤이즐(Hazel)
+
+#### Pair 19 | Widgets
+> 매일 새로운 영단어를 제공하는 위젯을 만들어보자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A19-Widgets)
+- Member : 제이드(Jade), 즈언하(Jeueonha)
+
+#### Pair 20 | GameplayKit
+> GameplayKit을 활용하여 가볍게 즐길 수 있는 게임을 만들어 보자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A20-GameplayKit)
+- Member : 도리(Dory), 마리(Mari)
 
 ### Mentor : 오스틴
 
