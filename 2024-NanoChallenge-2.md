@@ -5,25 +5,25 @@
 
 ## 🌞 Morning Session
 
-### Mentor : 멘토 이름
+### Mentor : Jason
 
-#### Pair 1 | (토픽명)
-> 유즈케이스 설명
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(Nickname), 닉네임(Nickname)
+#### Pair 1 | NFC
+> NFC 태그를 활용하여 미팅룸을 예약할 수 있게 만들자!
+- NFC
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M1-NFC)
+- Member : Jaws, Pika
 
-#### Pair 2 | (토픽명)
-> 유즈케이스 설명
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(Nickname), 닉네임(Nickname)
+#### Pair 2 | WidgetKit
+> 오늘의 운세를 쉽고 귀엽게 볼 수 있도록 하자!
+- widgets, watch complications, smart stack, Live Activities, Controls
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M2-WidgetKit)
+- Member : Sora, Soy
 
 #### Pair 3 | (토픽명)
-> 유즈케이스 설명
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(Nickname), 닉네임(Nickname)
+> 자신이 커스텀한 캐릭터와 마이룸을 위젯에서 보여주자!
+- Dynamic Island, StandBy Mode, Lock Screen
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M3-Widgets)
+- Member : 조이(Joy), 헤디(Hedy)
 
 ### Mentor : 오스틴
 
@@ -175,25 +175,23 @@
 
 ## 🌝 Afternoon Session
 
-### Mentor : 멘토 이름
+### Mentor : Jason
 
-#### Pair 1 | (토픽명)
-> 유즈케이스 설명
+#### Pair 1 | In-App Purchase
+> 앱스토어 결제로 간편하게 소진형 아이템 구매를 도와주자
 - (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(Nickname), 닉네임(Nickname)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A1-In-App-Purchase)
+- Member : 이안(Ian), 잉티(IngT)
 
-#### Pair 2 | (토픽명)
-> 유즈케이스 설명
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(Nickname), 닉네임(Nickname)
+#### Pair 2 | Music
+> 구독없이 즐길 수 있는 애플뮤직 라디오 기능을 몰입감있게 즐길 수 있도록 해주자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A2-Music/tree/main)
+- Member : Yu:D, JB
 
-#### Pair 3 | (토픽명)
-> 유즈케이스 설명
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
-- Member : 닉네임(Nickname), 닉네임(Nickname)
+#### Pair 3 | Siri
+> 매일 아침 간편하게 시리로 긍정확언을 브리핑 받자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A3-Siri)
+- Member : 세미(Sammy), 라프(Raf)
 
 ### Mentor : 오스틴
 
