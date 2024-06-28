@@ -179,7 +179,6 @@
 
 #### Pair 1 | In-App Purchase
 > 앱스토어 결제로 간편하게 소진형 아이템 구매를 도와주자
-- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A1-In-App-Purchase)
 - Member : 이안(Ian), 잉티(IngT)
 
