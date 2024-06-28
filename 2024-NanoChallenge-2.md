@@ -95,7 +95,6 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M15-RoomPlan)
 - Member : 티모(Teemo), 라움(Raum)
 
-
 ### Mentor : 곰민
 
 #### Pair 16 | Game Center
