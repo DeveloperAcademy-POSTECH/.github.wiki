@@ -97,6 +97,29 @@
 - Member : 티모(Teemo), 라움(Raum)
 
 
+### Mentor : 곰민
+
+#### Pair 16 | Game Center
+> 빙고를 통해 포항 맛집 도장깨기를 하자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M16-GameCenter)
+- Member : 니니(Nini), 래드(Rad)
+
+#### Pair 17 | Machine Learning
+> Machine Learning을 이용하여 멀리서도 수월하게 사진을 찍을 수 있게 하자.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M17-MachineLearning)
+- Member : 윈터(Winter), 헤라(Hera)
+
+#### Pair 18 | Machine Learning
+> 손이 자유롭지 못할 때 제스쳐로 음악을 컨트롤 하자.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M18-MachineLearning)
+- Member : 도도(Dodo), 조밀(Jomir)
+
+#### Pair 19 | Machine Learning
+> 포스텍 고양이들을 구분하고 만난 고양이들을 기록하자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M19-Machinelearning)
+- Member : 데이지(Daisy), 모수(Mosu)
+
+
 ### Mentor : 오스틴
 
 #### Pair 20 | ScreenTime
