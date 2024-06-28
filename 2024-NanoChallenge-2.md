@@ -25,6 +25,32 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M3-Widgets)
 - Member : 조이(Joy), 헤디(Hedy)
 
+### Mentor : 사야
+
+#### Pair 4 | Push To Talk
+> 매일 카풀을 하는 그룹의 구성원들끼리 카풀 전 쉽게 실시간 정보(도착시간과 위치)를 공유할 수 있게 해주자.
+- Push To Talk
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M4-Push_to_Talk)
+- Member : 아서(Arthur), 키니(Keenie)
+
+#### Pair 5 | Push To Talk
+> 콜포비아를 극복하고 싶은 사람이 친구와 가볍게 수다 떨며 음성 소통에 익숙해지도록 하는  어플을 만들어보자.
+- Push To Talk, AVFoundation
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M5-PushToTalk)
+- Member :  쿠미(Kumi), 제인(Jane)
+
+#### Pair 6 | Push To Talk
+> 매일 카풀을 하는 그룹의 구성원들끼리 카풀 전 쉽게 실시간 정보(도착시간과 위치)를 공유할 수 있게 해주자.
+- Push To Talk
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M6-Push_to_Talk)
+- Member : 헤일(Hale), 부(Boo) 
+
+#### Pair 7 | PencilKit
+> 매일 카풀을 하는 그룹의 구성원들끼리 카풀 전 쉽게 실시간 정보(도착시간과 위치)를 공유할 수 있게 해주자.
+- Push To Talk
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M07-PencilKit)
+- Member : 레모니(Lemoni), 라일리(Railey)
+
 ### Mentor : 린다
 
 #### Pair 12 | In-App Purchase
