@@ -11,13 +11,13 @@
 > NFC 태그를 활용하여 미팅룸을 예약할 수 있게 만들자!
 - NFC
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M1-NFC)
-- Member : Jaws, Pika
+- Member : 조스(Jaws), 피카(Pika)
 
 #### Pair 2 | WidgetKit
 > 오늘의 운세를 쉽고 귀엽게 볼 수 있도록 하자!
 - widgets, watch complications, smart stack, Live Activities, Controls
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M2-WidgetKit)
-- Member : Sora, Soy
+- Member : 소라(Sora), 소이(Soy)
 
 #### Pair 3 | WidgetKit
 > 자신이 커스텀한 캐릭터와 마이룸을 위젯에서 보여주자!
@@ -240,12 +240,18 @@
 #### Pair 2 | Music
 > 구독없이 즐길 수 있는 애플뮤직 라디오 기능을 몰입감있게 즐길 수 있도록 해주자!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A2-Music/tree/main)
-- Member : Yu:D, JB
+- Member : 유디(Yu:D), 제이비(JB)
 
 #### Pair 3 | Siri
 > 매일 아침 간편하게 시리로 긍정확언을 브리핑 받자!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A3-Siri)
 - Member : 세미(Sammy), 라프(Raf)
+
+#### Pair 4 | Siri
+> Siri를 사용해 가짜로 전화를 오게 해서 상황을 벗어날 수 있게 도와주자!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A4-Siri)
+- Member : 꾸기(Kkugy), 이수(Leesu)
+
 
 ### Mentor : 사야
 
