@@ -51,6 +51,29 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M07-PencilKit)
 - Member : 레모니(Lemoni), 라일리(Railey)
 
+### Mentor : 리이오
+
+#### Pair 8 | SharePlay
+> 
+- [🔗 Repository]()
+- Member : 라뮤(Lamyu), 길래(Gilah)
+
+#### Pair 9 | WeatherKit
+> 
+- [🔗 Repository]()
+- Member : 샘(Sam), 제패토(Geppetto)
+
+#### Pair 10 | WeatherKit
+> 카야와 푸딩의 
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M10-WeatherKit)
+- Member : 카야(Kaya), 푸딩(pudding)
+
+#### Pair 11 | WeatherKit
+> 
+- [🔗 Repository]()
+- Member : 제이미(Jamie), 해시(Hash)
+
+
 ### Mentor : 린다
 
 #### Pair 12 | In-App Purchase
