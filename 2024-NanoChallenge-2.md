@@ -353,13 +353,13 @@
 #### Pair 25 | Sensitive Content Analysis 
 >  ❗️헬스장 인증샷을 찍을 때 남의 나체가 나오지 않게 방지해주자❗️
 - Sensitive Content Analysis 
-- [🔗 Repository]()
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A25-SensitiveContentAnalysis)
 - Member : 제이(J), 고스트(Ghost)
 
 #### Pair 26 | PencilKit
 > 유아기 아이들에게 재미있는 글쓰기, 그림그리기 경험을 제공하자!
 - PencilKit, UIKit, Photos, AVFoundation
-- [🔗 Repository]()
+- [🔗 Repository]-
 - Member : 타이니(Tynee), 젤리(Jelly)
 
 ### Mentor : 규니
