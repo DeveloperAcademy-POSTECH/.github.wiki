@@ -341,6 +341,28 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A8-CoreSpotlight)
 - Member :  슌(Shuwn), 트란(Tran)
 
+### Mentor : 리이오
+
+#### Pair 9 | Core Motion
+> 친구들과 술자리에서 일정한 각도를 유지하며 아슬아슬하게 폰을 주고 받는 게임을 만들어보자!!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A9-CoreMotion)
+- Member :  세니(SENNY), 션(Sean)
+
+#### Pair 10 | Core Motion
+> 내 친구의 닉네임을 친구의 머리 위에 3D로 띄우고, 인터렉션하여 탭 할 때 움직이게 할 수 있다.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A10-CoreMotion)
+- Member :  료샤(Lyosha), 나인(Nain)
+
+#### Pair 11 | Core Motion
+> Academy@POSTECH - Team. 나무뒤에 진토.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A11-CoreMotion)
+- Member :  진토(Jinto), 나무디(Namudi)
+
+#### Pair 12 | Maps
+> MapKit에 있는 CoreLocation을 활용하여 사용자의 위치를 파악하고 이를 지도에 annotation을 통해 나타낼 수 있다.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A12-Maps)
+- Member :  이블린(Evelyn), 토피아(Topia)
+
 ### Mentor : 린다
 
 #### Pair 13 | Photo Editing
