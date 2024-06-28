@@ -247,6 +247,31 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A3-Siri)
 - Member : 세미(Sammy), 라프(Raf)
 
+### Mentor : 사야
+
+#### Pair 5 | ARKit
+> 직장에서 야근에 지친 회사원이 잠시 멍을 때리며 쉬고 싶을 때 앱을 키고 모닥불을 보며 불멍을 할 수 있는 앱
+- ARKit + SceneKit 
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A05-ARKit)
+- Member : 웰디(WellD), 에이치(H)
+
+#### Pair 6 | Augmented Reality
+> AR게임 형식으로 탑의 구조를 이해하고 유물 발굴 과정을 체험할 수 있게 하자!
+- AR Kit, Reality Kit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A6-AugmentedReality)
+- Member :  도라미(Dorami), 루카스(Lucas)
+
+#### Pair 7 | Augmented Reality
+> 어디서든 현실감 있게 농구게임을 즐길 수 있게 하자
+- AR Kit, Scene Kit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A7-AugmentedReality)
+- Member :  진(Jin), 호랑(Horang)
+
+#### Pair 8 | Core spotlight
+> 운동일지를 쓴 뒤 코어 스팟라잇을 통해 앱을 열지 않고도 원하는 기록에 빠르게 접근할 수 있게 하자!
+- Spotlight, SwiftData
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A8-CoreSpotlight)
+- Member :  슌(Shuwn), 트란(Tran)
 
 ### Mentor : 린다
 
