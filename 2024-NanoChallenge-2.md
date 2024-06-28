@@ -261,8 +261,8 @@
 - Member : 폰(Pawn), 구름(Gureum)
 
 #### Pair 15 | WeatherKit
-> 
-- [🔗 Repository]
+> 웨더킷을 사용하여 세차를 하기 좋은 날을 추천해줍니다
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A15-WeatherKit)
 - Member : 후투티(Hututi), 단비(danbi)
 
 #### Pair 16 | SceneKit
