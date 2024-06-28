@@ -73,7 +73,6 @@
 - [🔗 Repository]()
 - Member : 제이미(Jamie), 해시(Hash)
 
-
 ### Mentor : 린다
 
 #### Pair 12 | In-App Purchase
@@ -118,7 +117,6 @@
 > 포스텍 고양이들을 구분하고 만난 고양이들을 기록하자!
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M19-Machinelearning)
 - Member : 데이지(Daisy), 모수(Mosu)
-
 
 ### Mentor : 오스틴
 
