@@ -132,6 +132,26 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M28-Music)
 - Member : 도란(Doran), 시네필(Cinephile)
 
+### Mentor : 도라
+
+#### Pair 29 | Core Motion
+> 머리의 움직임으로 턱걸이 개수를 세어주자
+- Core Motion
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M29-CoreMotion)
+- Member : 타냐(Tanya), 마일스(Miles)
+
+#### Pair 30 | MapKit
+> 효자동에 처음 오는 사람들에게 효자동의 맛집을 알려주는 지도를 제공하자
+- MapKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M30-Maps)
+- Member : 고고(Gogo), 짜잔(Jjajan)
+
+#### Pair 31 | MapKit
+> 강아지 산책 중 마킹 위치를 표시할 수 있는 지도를 만들자!
+- MapKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M31-Maps)
+- Member : 안나(Anna), 루이(Louis)
+
 ### Mentor : MK
 
 #### Pair 32 | Research & Care
@@ -361,6 +381,27 @@
 - AVKit, ARKit(EyeTracking)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A30-Video)
 - Member : 스눅(SNOOQ)
+
+
+### Mentor : 도라
+
+#### Pair 31 | Push To Talk
+> 애플 아카데미 사람들이 약속 상대가 어디인지 궁금할 때 소통을 도와주자 🗣️
+- Push To Talk
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A31-PushToTalk)
+- Member :구리스(Guryss), 블리시(Blissey)
+
+#### Pair 32 | HealthKit
+> 평균형 러너가 러닝페이스를 조절할 수 있도록 해주자
+- HealthKit, CoreLocation 
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A32-HealthKit)
+- Member :린(Rin), 제로(Zero)
+
+#### Pair 33 | HealthKit
+> 운동 정보와 수면 기록을 한 번에 확인할 수 있도록 하자
+- HealthKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A33-HealthKit)
+- Member :큐(Q), 브리(Brea)
 
 ### Mentor : MK
 
