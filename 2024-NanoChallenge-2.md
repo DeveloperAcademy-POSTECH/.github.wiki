@@ -59,8 +59,8 @@
 - Member : 나다(Nada), 한톨(Hantol)
 
 #### Pair 13 | In-App Purchase
-> 
-- [🔗 Repository]
+> 귀여운건 공짜로 얻을 수 없다: In-App Purchase로 귀여운 고양이 사진을 소장하세요.
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M13-InAppPurchase)
 - Member : 브루클린(Brooklyn), 페더(Feather)
 
 #### Pair 14 | RoomPlan
