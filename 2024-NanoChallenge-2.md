@@ -171,19 +171,25 @@
 #### Pair 42 | Core Spotlight
 > Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
 - (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M42-CoreSpotlight)
 - Member : 브릿(Brit), 자운드(JJJJound)
+
+#### Pair 43 | Notification
+> Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M43-Notification)
+- Member : 나기(Nagi), 준재(ZunZae)
 
 #### Pair 44 | Notification
 > 적절한 알림을 주어 학생은 일정한 시간에 일기를 작성하고, 선생님은 학생이 제출한 일기를 확인하게 하자
 - (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M44-Notification)
 - Member : 그루(Groo), 에이스(Ace)
 
 #### Pair 45 | Notification
 > 물리적으로 C5에 도착하면 체킹하세요라는 알림이 뜬다.
 - Swift Data
-- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M45-Notification)
 - Member : 레디(Ready), 뉴런(Neuron)
 
 ### Mentor : 링고
@@ -360,6 +366,32 @@
 - Core Bluetooth
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A43-CoreBluetooth)
 - Member : 필갱(Pilgaaang), 루시드(Lucid)
+
+### Mentor : 섭
+
+#### Pair 44 | NFC
+> coreNFC + MessageKit을 활용해 C5 화장실에서 발생할 수 있는 불편하고 긴급한 상황들을 손쉽게 신고할 수 있도록 도와준다!
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A44-NFC)
+- Member : 이븨(Evie), 모아나(Moana)
+
+#### Pair 45 | NFC
+> 직접 타이머를 설정하지 않아도 NFC 태그를 통해 자동으로 타이머를 설정해주고 내가 현재 어느 세탁기기를 사용하고 있는지 사용 중인 세탁기기의 위치를 시각적으로 확인이 가능한,세탁기기가 끝나면 종료 알림(타이머)을 알려주는 앱
+- Core NFC
+- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A45-NFC)
+- Member : 해피(Happy), 지지(jiji)
+
+#### Pair 46 | App Clips
+> GuestBlock은 Apple Developer Academy @ POSTECH의 러너들 간 익명 소통을 위한 방명록 앱입니다. 앱 클립 코드를 통해 빠르고 간편하게 방명록에 접속할 수 있습니다.
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A46-App-Clips)
+- Member : 카키(Khaki), 보노(Bono)
+
+#### Pair 47 | App Clips
+> 카페테리아에서 러너들이 한 명을 정하기 위해 쪼들리게 쓸 수 있는 게임을 만들어보자!
+- (추가적으로 사용된 기술이 있다면 기재)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A47-AppClips)
+- Member : 비전(vision), 로셸(Rochelle)
 
 ### Mentor : 링고
 
