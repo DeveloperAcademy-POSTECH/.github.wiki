@@ -286,6 +286,19 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M46-HomeKit)
 - Member : 시시(Sisi), 페이커(Faker)
 
+### Mentor : 아이작
+
+#### Pair 47 | WebKit
+> 대중교통에서조차 논문을 보는 슬픈 대학원생
+- HomeKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M47-WebKit)
+- Member : 시시(Sisi), 페이커(Faker)
+
+#### Pair 48 | Core Bluetooth
+> 애플워치 비사용자를 위한 나의 찾기 단축키
+- HomeKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M48-CoreBluetooth)
+- Member : 시시(Sisi), 페이커(Faker)
 
 
 ## 🌝 Afternoon Session
