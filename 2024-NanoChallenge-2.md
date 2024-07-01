@@ -601,13 +601,13 @@
 ### Mentor : 아이작
 
 #### Pair 50 | ScreenTime
-> SharePlay를 활용한 실시간 수학 문제 풀이 공유 캔버스
+> 점진적으로 자기절제의 영역을 넓히는 것
 - ScreenTime
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A50-ScreenTime)
 - Member: 몽피(Monfi), 김리(Gimli)
 
 #### Pair 51 | PDFKit
-> 챌린지 티켓을 월렛에 보관할 수 있는 경험을 통해 챌린지에 몰두할 수 있는 환경을 만들어주자
+> PDFKit을 활용하여 개인정보가 들어있는 문서를 앱에서 모아볼 수 있고, 불러온 문서의 특정 문자열을 가려준 후에 파일에 저장 및 공유하는 앱.
 - PDFKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A51-PDFKit)
 - Member : 이오(IO), 나우(Now)
