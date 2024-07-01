@@ -269,7 +269,7 @@
 
 #### Pair 44 | Notification
 > 적절한 알림을 주어 학생은 일정한 시간에 일기를 작성하고, 선생님은 학생이 제출한 일기를 확인하게 하자
-- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M44-Notification)
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M44-Notification)
 - Member : 그루(Groo), 에이스(Ace)
 
 #### Pair 45 | Notification
