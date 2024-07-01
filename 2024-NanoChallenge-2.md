@@ -565,7 +565,6 @@
 
 #### Pair 44 | NFC
 > coreNFC + MessageKit을 활용해 C5 화장실에서 발생할 수 있는 불편하고 긴급한 상황들을 손쉽게 신고할 수 있도록 도와준다!
-- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A44-NFC)
 - Member : 이븨(Evie), 모아나(Moana)
 
@@ -577,13 +576,11 @@
 
 #### Pair 46 | App Clips
 > GuestBlock은 Apple Developer Academy @ POSTECH의 러너들 간 익명 소통을 위한 방명록 앱입니다. 앱 클립 코드를 통해 빠르고 간편하게 방명록에 접속할 수 있습니다.
-- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A46-App-Clips)
 - Member : 카키(Khaki), 보노(Bono)
 
 #### Pair 47 | App Clips
 > 카페테리아에서 러너들이 한 명을 정하기 위해 쪼들리게 쓸 수 있는 게임을 만들어보자!
-- (추가적으로 사용된 기술이 있다면 기재)
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A47-AppClips)
 - Member : 비전(vision), 로셸(Rochelle)
 
