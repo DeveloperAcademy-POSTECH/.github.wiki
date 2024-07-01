@@ -565,18 +565,18 @@
 
 #### Pair 44 | NFC
 > coreNFC + MessageKit을 활용해 C5 화장실에서 발생할 수 있는 불편하고 긴급한 상황들을 손쉽게 신고할 수 있도록 도와준다!
-- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A44-NFC)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A44-NFC)
 - Member : 이븨(Evie), 모아나(Moana)
 
 #### Pair 45 | NFC
 > 직접 타이머를 설정하지 않아도 NFC 태그를 통해 자동으로 타이머를 설정해주고 내가 현재 어느 세탁기기를 사용하고 있는지 사용 중인 세탁기기의 위치를 시각적으로 확인이 가능한,세탁기기가 끝나면 종료 알림(타이머)을 알려주는 앱
 - Core NFC
-- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A45-NFC)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A45-NFC)
 - Member : 해피(Happy), 지지(jiji)
 
 #### Pair 46 | App Clips
 > GuestBlock은 Apple Developer Academy @ POSTECH의 러너들 간 익명 소통을 위한 방명록 앱입니다. 앱 클립 코드를 통해 빠르고 간편하게 방명록에 접속할 수 있습니다.
-- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A46-App-Clips)
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A46-App-Clips)
 - Member : 카키(Khaki), 보노(Bono)
 
 #### Pair 47 | App Clips
@@ -597,3 +597,17 @@
 - PassKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A49-Wallet)
 - Member : 벨(Bell), 보니(Bonnie)
+
+### Mentor : 아이작
+
+#### Pair 50 | ScreenTime
+> SharePlay를 활용한 실시간 수학 문제 풀이 공유 캔버스
+- ScreenTime
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A50-ScreenTime)
+- Member: 몽피(Monfi), 김리(Gimli)
+
+#### Pair 51 | PDFKit
+> 챌린지 티켓을 월렛에 보관할 수 있는 경험을 통해 챌린지에 몰두할 수 있는 환경을 만들어주자
+- PDFKit
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A51-PDFKit)
+- Member : 이오(IO), 나우(Now)
