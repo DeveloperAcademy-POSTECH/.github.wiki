@@ -376,8 +376,8 @@
 ### Mentor : 린다
 
 #### Pair 13 | Photo Editing
-> 
-- [🔗 Repository]
+> PhotoKit 을 이용하여 기존 앨범에 있는 사진들로 인생네컷 같은 컨셉의 프레임 사진을 만들 수 있는 앱입니다!
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A13-PhotoEditing)
 - Member : 노랑(Norang), 맥(Mac)
 
 #### Pair 14 | WeatherKit
