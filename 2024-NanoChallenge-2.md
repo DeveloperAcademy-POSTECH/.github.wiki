@@ -259,20 +259,17 @@
 
 #### Pair 42 | Core Spotlight
 > Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M42-CoreSpotlight)
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M42-CoreSpotlight)
 - Member : 브릿(Brit), 자운드(JJJJound)
 
 #### Pair 43 | Notification
 > Spotlight & Siri의 단축어 기능을 이용해서 라면 종류에 따른 타이머를 쉽고 빠르게 실행!
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M43-Notification)
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M43-Notification)
 - Member : 나기(Nagi), 준재(ZunZae)
 
 #### Pair 44 | Notification
 > 적절한 알림을 주어 학생은 일정한 시간에 일기를 작성하고, 선생님은 학생이 제출한 일기를 확인하게 하자
-- (추가적으로 사용된 기술이 있다면 기재)
-- [🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M44-Notification)
+- 🔗 [Repository](https://github.com/DeveloperAcademy-POSTECH/](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M44-Notification)
 - Member : 그루(Groo), 에이스(Ace)
 
 #### Pair 45 | Notification
