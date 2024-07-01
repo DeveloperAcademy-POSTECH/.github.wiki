@@ -87,7 +87,7 @@
 
 #### Pair 14 | RoomPlan
 > 
-- [🔗 Repository]
+- [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M14-RoomPlan)
 - Member : 라무네(Ramune), 라벤더(Lavender)
 
 #### Pair 15 | RoomPlan
