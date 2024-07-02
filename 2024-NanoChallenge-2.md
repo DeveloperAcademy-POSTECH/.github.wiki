@@ -86,7 +86,7 @@
 - Member : 브루클린(Brooklyn), 페더(Feather)
 
 #### Pair 14 | RoomPlan
-> 
+> 애플의 RoomPlan 기술로 집안의 공간을 손쉽게 3D로 스캔하고 관리할 수 있는 혁신적인 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-M14-RoomPlan)
 - Member : 라무네(Ramune), 라벤더(Lavender)
 
@@ -376,7 +376,7 @@
 ### Mentor : 린다
 
 #### Pair 13 | Photo Editing
-> PhotoKit 을 이용하여 기존 앨범에 있는 사진들로 인생네컷 같은 컨셉의 프레임 사진을 만들 수 있는 앱입니다!
+> PhotoKit 을 이용하여 기존 앨범에 있는 사진들로 인생네컷 같은 컨셉의 프레임 사진을 만들 수 있는 앱
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-NC2-A13-PhotoEditing)
 - Member : 노랑(Norang), 맥(Mac)
 
