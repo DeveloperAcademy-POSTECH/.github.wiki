@@ -5,3 +5,4 @@
 
 [[2024 NanoChallenge 2]]
 
+[[2024 MiniChallenge 3]]
