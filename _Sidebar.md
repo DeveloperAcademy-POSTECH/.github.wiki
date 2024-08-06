@@ -5,6 +5,7 @@
 <ul>
   <li> [[2024 MiniChallenge 2]] </li>
   <li> [[2024 NanoChallenge 2]] </li>
+  <li> [[2024 MiniChallenge 3]] </li>
 </ul>
 </details>
 
