@@ -5,6 +5,8 @@
 
 ## 🌞 Morning Session
 
+### Mentor : Milli
+
 #### Team 1 | Crystal Middle School
 > 스티브 꼬북스와 함께 거북목을 탈출! 
 - SwiftData, CoreMotion
@@ -16,6 +18,8 @@
 - SwiftData
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M02-SpyFamily)
 - Member : 예(Ye), 준요(Junyo), 자운드(JJJJound), 나나(Nana), 하래(Harae)
+
+### Mentor : Austin
 
 #### Team 3 | 누구길래? 티몬데오드란트
 > 물건에 미련이 많아 잘 버리지 못하는 사람들이 챌린지를 통한 미련 버리기 연습으로 물건을 잘 버릴 수 있도록 도와주는 어플 
@@ -35,6 +39,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M5-T_Issue)
 - Member : 그림(Greem), 도도(Dodo), 라일리(Riley), 제니스(Zenith)
 
+### Mentor : Judy
+
 #### Team 6 | 라벤더 팜하니
 > 친구들과 낮잠을 공유하고 서로 깨워주며 긍정적인 낮잠 경험을 만들어가는 프라이빗 소셜 서비스 
 - Notification, CallKit, WidgetKit, CustomUI(Camera, Progress bar...etc), Firebase, APNs
@@ -47,6 +53,8 @@
 - CreateML, Image Classification, CoreLocation, Firebase
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M07-PAHWAHA)
 - Member : 제이미(Jamie), 그루(Groo), 시네필(Cinephile), 푸딩(Pudding), 페더(Feather)
+
+### Mentor : Jason
 
 #### Team 8 | 특전사
 > 현실에서의 전시에서 여러 불편 요소들을 최소화 하기 위하여 VR공간에서 실제와 같은 전시회를 몰입감 있게 구현한 앱입니다. 
@@ -66,6 +74,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M10-Alright)
 - Member : 루피(Luffy), 제라스(Xerath), 마스(Mars), 앵지(Angzi), 안나(Anna)
 
+### Mentor : Dora
+
 #### Team 11 | Charge해요
 > 걷기를 좋아하는 사람들이 걷기를 재미있는 방식으로 기록해서 친구들과 공유하며 즐길 수 있게 도와주는 앱 *땅따먹기 게임 
 - MapKit, SwiftData, Server(Firebase)
@@ -84,6 +94,8 @@
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M13-OHNICE.git)
 - Member : 샘(Sam), 베로(Vero), 루이(Louis), 레디(Ready), 해나(Hannah)
 
+### Mentor : Gyunni
+
 #### Team 14 | 소이라떼 톨사이즈
 > 일정이 정해지지 않은 취준생들이 “4시간 동안 목표를 설정하고 집중”할 수 있도록 도움을 줄 수 있는 앱입니다. 
 - CoreData, Combine
@@ -101,6 +113,8 @@
 - Lottie, Figma, Blender, Java Spring, AWS
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-M16-Bbew)
 - Member : 부(BOO), 준재(ZunZae), 뉴준성(newJunsung), 에이스(Ace)
+
+### Mentor : Sup
 
 #### Team 17 | 내 테크가 이렇게 귀여울리 없어!
 티모수 샬라메는 사실 공주이고 테크는 취미입니다만, 문제라도?
@@ -124,6 +138,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 
 ## 🌝 Afternoon Session
 
+### Mentor : MK
+
 #### Team 1 | 웬밥이즈잉
 > 마음에 안 드는 가구에 대한 기억을 불러일으키고 가구를 캐릭터화하여 가구에 대한 인식을 변화시켜주는 앱 
 - UserDefault
@@ -141,6 +157,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 - CoreData, RealityKit, ArKit, PencilKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-A03-Sgrr.git)
 - Member : 도라미(Dorami), 이블린(Evelyn), 타이니(Tynee), 티나(Tina)
+
+### Mentor : Gommin
 
 #### Team 4 | K-잠만보
 > “화”해는 “음”악으로!
@@ -161,6 +179,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-A06-LuLuRaSean)
 - Member : 루카스(Lucas), 라프(Raf), 션(Sean), 루시드(Lucid)
 
+### Mentor : Jiku
+
 #### Team 7 | 아니근데
 > 관객에게 들리는 밴드의 각 악기별 상대적인 소리 크기를 연주자에게 시각적으로 알려주는 앱 
 - AVfoundation, CoreAudio, CoreData, SoundAnalysis
@@ -179,6 +199,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-A9-TeamOn)
 - Member : 수박(Soopark), 제로(Zero), 이븨(Evie), 펑키(Funky), 웰디(WellD)
 
+### Mentor : Young
+
 #### Team 10 | 미숙가루들
 > 선뜻 다가가기 어려운 포스텍 학생과 러너들이 직접 만나서 함께 시간을 보낼 수 있도록 연결해주는 앱입니다. 
 - Firebase Realtime Database, MapKit, Nearby Interaction, iMessage
@@ -192,6 +214,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-A11-RainbowRicecake)
 - Member : 구름(Gureum), 노랑(Norang), 마티(Marty), 무니(Mooni), 쎄미(Sammy)
 
+### Mentor : Yeni
+
 #### Team 12 | 문크리스탈
 > 사진, 영상을 많이 찍는 아이돌 팬의 휴대폰 용량 정리 과정을 도와주는 앱 
 - WidgetKit, ActivityKit, NotificationCenter, SwiftData, UserDefault, AppIntents, Lottie, NSURLResourceKey
@@ -203,6 +227,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 - SwiftData, WeatherKit, CoreML, Word Tagging, Vision, Core Image
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-A13-PlanetB.git)
 - Member : 마리(Mari), 디케이(DK), 에이치(H), 토피아(Topia), 진토(Jinto)
+
+### Mentor : Leeo
 
 #### Team 14 | TECHNO
 > "잊어버렐라"는 비 오는 날 사용자가 의식하고 있지 않던 상황에서 알람을 줌으로써, 바쁜 아침 우산을 챙기는 것을 잊어버려 새로운 우산을 구매하게 되는 사용자가 우산을 챙길 수 있도록 도와주는 앱입니다.  
@@ -216,6 +242,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-A15-5GERS)
 - Member : 세니(Senny), 진(Jin), 젤리(Jelly), 하니(Hani), 제이드(Jade)
 
+### Mentor : Rinda
+
 #### Team 16 | 팔랑팔랑
 > 몰입에서 빠져나오지 못해 약속으로의 출발이 늦어지는 사용자 에게
 자리에서 벗어나야만 완수 가능한 미션을 제공하여 생각 귀신을 이겨낼 수 있도록 도와주는 앱 
@@ -228,6 +256,8 @@ To Do 평균 수행률 70%가 되는 당신을 위한 꿈같은 To Do App, To dr
 - Widget(구현예정), CloudKit
 - [🔗 Repository](https://github.com/DeveloperAcademy-POSTECH/2024-MC3-A17-ApplePuffGirls)
 - Member : 김리(Gimli), 로셸(Rochelle), 제리(Jerrie), 다다(Dada), 구리스(Guryss)
+
+### Mentor : Saya
 
 #### Team 18 | 하와이안 피자
 > 'Moare'는 사용자가 미리 설정한 아침 루틴과 외출 시간을 바탕으로 최적의 시간에 알람을 제공해 줍니다. 또한 타이머를 활용하여 지정한 루틴을 순서대로 진행함으로써 아침 준비 시간을 효율적으로 관리할 수 있도록 돕습니다. 
