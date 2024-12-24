@@ -10,10 +10,6 @@
 </ul>
 </details>
 
-
-#### 📱 On App Store
-
-
 <h2><a href="https://github.com/DeveloperAcademy-POSTECH/.github/wiki/Cohort-2023">Cohort 2023</a></h2>
 </br>
 
