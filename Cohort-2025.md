@@ -1,10 +1,12 @@
-## Cohort 2024
+## Cohort 2025
 
 #### 1. Challenge
-[[2024 MiniChallenge 2]]
+[[2025 Challenge 2]]
 
-[[2024 NanoChallenge 2]]
+[[2025 Challenge 3]]
 
-[[2024 MiniChallenge 3]]
+[[2025 Challenge 4]]
 
-[[2024 MacroChallenge]]
+[[2025 Challenge 5]]
+
+[[2025 Challenge 6]]
