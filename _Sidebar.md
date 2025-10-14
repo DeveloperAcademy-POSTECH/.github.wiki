@@ -3,7 +3,9 @@
 <details>
 <summary>Challenge Repositories</summary>
 <ul>
-
+  <li> [[2025 Challenge 3]] </li>
+  <li> [[2025 Challenge 4]] </li>
+  <li> [[2025 Challenge 6]] </li>
 </ul>
 </details>
 
